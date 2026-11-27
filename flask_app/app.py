@@ -1,6 +1,7 @@
 from flask import Flask
 from . import routes_api
 from . import routes_pages
+from . import routes_admin
 
 class DevelopmentConfig:
     """Development-specific configuration"""
@@ -38,9 +39,11 @@ def create_app(config_name="prod"):
     if config_name == 'prod': # pragma: no cover
         app.register_blueprint(routes_api.bp, url_prefix="/api")
         app.register_blueprint(routes_pages.bp, url_prefix="/api")
+        app.register_blueprint(routes_admin.bp, url_prefix="/api")
     else:
         app.register_blueprint(routes_api.bp)
         app.register_blueprint(routes_pages.bp)
+        app.register_blueprint(routes_admin.bp)
 
     return app
 

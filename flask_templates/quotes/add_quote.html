@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta name="robots" content="noindex" />
+		<title>Add a quote</title>
+		<!-- Use static CSS from /public/build/tailwind.css -->
+		<link rel="stylesheet" href="../../public/build/tailwind.css" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+			rel="stylesheet" />
+	</head>
+	<body class="min-h-screen bg-gray-100 font-body text-gray-900">
+		<main class="mx-auto max-w-[38rem] px-3 py-10">
+			<h1 class="mb-6 text-2xl">Add a quote</h1>
+
+			{% if added %}
+			<p role="status" class="mb-6 bg-pacific-blue-100 p-3 text-pacific-blue-900">
+				Quote added. It's live now.
+			</p>
+			{% endif %}
+			{% if errors %}
+			<div role="alert" class="mb-6 bg-pink-200 p-3 text-pink-950">
+				<ul class="list-inside list-disc">
+					{% for error in errors %}
+					<li>{{ error }}</li>
+					{% endfor %}
+				</ul>
+			</div>
+			{% endif %}
+
+			<form method="post" class="flex flex-col gap-4">
+				<div id="lines" class="flex flex-col gap-4">
+					{% set texts = form.getlist('quote') or [''] %}
+					{% set authors = form.getlist('author') or [''] %}
+					{% for i in range(texts|length) %}
+					<fieldset class="line flex flex-col gap-2 border-l-4 border-pink-400 bg-gray-200 p-3">
+						<legend class="sr-only">Line</legend>
+						<label class="flex flex-col gap-1">
+							Quote
+							<textarea name="quote" rows="4" class="bg-gray-100">{{ texts[i] }}</textarea>
+						</label>
+						<label class="flex flex-col gap-1">
+							Author <span class="text-sm text-gray-700">(optional)</span>
+							<input name="author" type="text" value="{{ authors[i] if i < authors|length }}" class="bg-gray-100" />
+						</label>
+					</fieldset>
+					{% endfor %}
+				</div>
+				<button
+					type="button"
+					id="add-line"
+					hidden
+					class="self-start text-pacific-blue-600 underline hover:text-pacific-blue-900">
+					+ Add a reply (dialogue)
+				</button>
+
+				<div class="flex flex-col gap-2">
+					<label class="flex flex-col gap-1">
+						Tag
+						<input
+							id="tag"
+							name="tag"
+							type="text"
+							list="tags"
+							required
+							placeholder="pick one below or type a new one"
+							value="{{ form.get('tag', '') }}"
+							autocapitalize="off"
+							autocomplete="off"
+							class="bg-gray-100" />
+					</label>
+					<datalist id="tags">
+						{% for tag in tags %}
+						<option value="{{ tag }}"></option>
+						{% endfor %}
+					</datalist>
+					<div id="tag-chips" hidden class="flex flex-wrap gap-2">
+						{% for tag in tags %}
+						<button
+							type="button"
+							data-tag="{{ tag }}"
+							class="tag-chip border border-pacific-blue-600 px-2 py-1 text-sm text-pacific-blue-600 hover:bg-pacific-blue-100 aria-pressed:bg-pacific-blue-600 aria-pressed:text-gray-100">
+							{{ tag }}
+						</button>
+						{% endfor %}
+					</div>
+				</div>
+
+				<label class="flex flex-col gap-1">
+					Date pattern
+					<span class="text-sm text-gray-700"
+						>Only for the "date" tag. "weekday dd/mm/YYYY", * = any, monday = 0. E.g. "* 25/12/*",
+						"0 */*/*"</span
+					>
+					<input
+						name="date"
+						type="text"
+						value="{{ form.get('date', '') }}"
+						autocapitalize="off"
+						class="bg-gray-100" />
+				</label>
+
+				<button
+					type="submit"
+					class="self-start bg-pacific-blue-600 px-4 py-2 text-gray-100 hover:bg-pacific-blue-900">
+					Add quote
+				</button>
+			</form>
+
+			{% if pending %}
+			<section class="mt-12">
+				<h2 class="mb-3 text-xl">Not yet pulled into git ({{ pending|length }})</h2>
+				<ul class="flex flex-col gap-3">
+					{% for quote in pending %}
+					<li class="bg-gray-200 p-3">
+						<span class="text-sm text-gray-700"
+							>{{ quote.tag }}{% if quote.date %} · {{ quote.date }}{% endif %}</span
+						>
+						{% for line in quote.lines %}
+						<p class="whitespace-pre-line">{{ line.quote.replace('\\n', '\n') }}{% if line.author %} — {{ line.author }}{% endif %}</p>
+						{% endfor %}
+					</li>
+					{% endfor %}
+				</ul>
+			</section>
+			{% endif %}
+		</main>
+		<script>
+			const addLine = document.getElementById('add-line');
+			addLine.hidden = false;
+			addLine.addEventListener('click', () => {
+				const lines = document.getElementById('lines');
+				const copy = lines.querySelector('.line').cloneNode(true);
+				copy.querySelectorAll('input, textarea').forEach((field) => (field.value = ''));
+				lines.appendChild(copy);
+				copy.querySelector('textarea').focus();
+			});
+
+			const tagInput = document.getElementById('tag');
+			const chips = document.querySelectorAll('.tag-chip');
+			const syncChips = () =>
+				chips.forEach((chip) =>
+					chip.setAttribute('aria-pressed', chip.dataset.tag === tagInput.value.trim().toLowerCase()),
+				);
+			chips.forEach((chip) =>
+				chip.addEventListener('click', () => {
+					tagInput.value = chip.dataset.tag;
+					syncChips();
+				}),
+			);
+			tagInput.addEventListener('input', syncChips);
+			document.getElementById('tag-chips').hidden = false;
+			syncChips();
+		</script>
+	</body>
+</html>

@@ -51,6 +51,14 @@ If someone try to to use some of this as a basis for something else...
 
 5. `npm run deploy` need to be adapted to your server configuration. Right now it send everything to my ~ directory, then move it to /var/www/, and write to a .updated file. A watcher catch this change and reload the server.
 
+### Adding quotes remotely
+
+`/api/quotes/add` is a small form to add quotes from anywhere. It has no auth of its own: protect it in Caddy (hash from `caddy hash-password`):
+New quotes go to an inbox file (`quotes_inbox.json` next to `dist/`, or `$QUOTES_INBOX`), which deploys don't touch, and are served right away. The Flask process needs write access to that folder.
+
+- `npm run pullQuotes`: merges the server inbox into `public/data/quotes.json` (commit it).
+- `npm run deploy` then prunes from the inbox the quotes now in the deployed `quotes.json`.
+
 ## Contributing
 
 Uh... I guess contact me?

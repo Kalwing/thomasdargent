@@ -3,6 +3,7 @@ import datetime
 import json
 import random
 from pathlib import Path
+from .quote_store import load_inbox
 
 bp = Blueprint("api", __name__)
 
@@ -55,6 +56,9 @@ def pick_quote(date: datetime.date=None, tag: str=None, to_avoid: list[str]=[], 
                 path = Path(current_app.static_folder)/'data/quotes_sorted.json'
                 with open(path, 'r') as file:
                     quotes = json.loads(file.read())
+                for quote in load_inbox():
+                    entry = {k: v for k, v in quote.items() if k != "tag"}
+                    quotes.setdefault(quote["tag"], []).append(entry)
 
                 if test_date:
                     tested_date = date if date is not None else datetime.date.today()
@@ -71,7 +75,7 @@ def pick_quote(date: datetime.date=None, tag: str=None, to_avoid: list[str]=[], 
                 return None
     path = Path(current_app.static_folder)/'data/quotes.json'
     with open(path, 'r') as file:
-        quote_array = json.loads(file.read())
+        quote_array = json.loads(file.read()) + load_inbox()
         r = random.choice(quote_array)
         # dated quote should only appear at the defined date
         while r["tag"] in ("date", *to_avoid):

@@ -19,3 +19,4 @@ tests/accessibility.log
 tests/*.log
 htmlcov/
 .coverage
+quotes_inbox.json
