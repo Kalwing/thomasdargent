@@ -29,7 +29,7 @@
 				href=""
 				>Thomas Dargent</a
 			>
-			<button id="show-btn" class="w-full text-center bg-gray-100 border shadow-md -rotate-1 rotate-1 sm:hidden border-pink-950 dark:bg-gray-1000 dark:border-pink-600" type="button">↧</button>
+			<button id="show-btn" class="w-full text-center bg-gray-100 border shadow-md -rotate-1 rotate-1 sm:hidden border-pink-950 dark:bg-gray-1000 dark:border-pink-600" type="button" aria-label="Show menu" aria-expanded="false" aria-controls="menu">↧</button>
 			<ul id="menu" class="mt-4 *:bg-gray-200 *:lg:bg-transparent dark:*:bg-gray-1000 dark:border dark:border-pink-400 dark:[&_li+li]:border-t dark:[&_li+li]:border-pink-400 hidden sm:block text-base">
 				<li class="p-1">
 					<a href="#portfolio" class="hover:ml-4 hover:text-pacific-blue-600 dark:hover:text-pink-400">Portfolio</a>
@@ -69,7 +69,6 @@
 					viewBox="0 0 100 100"
 					xmlns="http://www.w3.org/2000/svg"
 					class="tracking-wide fill-pacific-blue-600 dark:fill-pink-400 absolute -top-12 left-[calc(50%-9rem)] w-72 animate-spin-slow font-heading [overflow:visible] sm:-top-24 sm:left-[calc(50%-16rem)] sm:w-[32rem] dark:sm:-top-40 xl:-top-36 xl:left-[calc(50%-21rem)] xl:w-[42rem] dark:xl:-top-52"
-					alt="Jack of few trades — Master of none"
 					aria-label="Jack of few trades — Master of none">
 					<path
 						fill="#00000000"
@@ -87,7 +86,7 @@
 				</svg>
 
 			</div>
-			<div alt="grid" class="hidden dark:lg:block absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 border border-gray-100 opacity-15  h-full w-full max-h-[768px] max-w-screen-md" style="background-image: url(img/grid.webp)"></div>
+			<div class="hidden dark:lg:block absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 border border-gray-100 opacity-15  h-full w-full max-h-[768px] max-w-screen-md" style="background-image: url(img/grid.webp)"></div>
 			<div class="absolute hidden text-4xl text-pink-600 dark:md:block right-8 top-8 font-heading" aria-hidden="true">
 				<p class="leading-none"><span class="hidden xl:inline-block">THOMAS</span> DARGENT</p>
 				<p class="leading-none opacity-75 text-gray-1000 text-shadow-thin shadow-gray-200"><span class="hidden xl:inline-block">THOMAS</span> DARGENT</p>
@@ -196,7 +195,7 @@
 		<section
 			id="contact"
 			aria-labelledby="contact-title"
-			class="relative block h-[70vh] overflow-hidden bg-gray-200 dark:bg-gray-1000 dark:border-t-2 dark:border-pink-600 px-6 py-16 sm:px-16 lg:pl-72 xl:pl-96">
+			class="relative block min-h-[70vh] overflow-hidden bg-gray-200 dark:bg-gray-1000 dark:border-t-2 dark:border-pink-600 px-6 py-16 sm:px-16 lg:pl-72 xl:pl-96">
 			<div>
 				<h1 id="contact-title" class="text-right font-heading text-6xl sm:text-8xl lg:text-left relative dark:text-pink-400 dark:after:content-[''] dark:after:block dark:after:h-10 dark:after:w-10 dark:after:absolute dark:after:-top-8 dark:after:right-20 dark:sm:after:right-36 dark:lg:after:left-44 dark:after:bg-[url(../img/star.svg)] dark:after:bg-contain">Contact</h1>
 			</div>
@@ -209,12 +208,12 @@
 				<ul class="p-0 list-none">
 					<li>
 						<a href="https://www.linkedin.com/in/thomas-dargent1/" class="block"
-							><img src="img/LinkedInIcon.png" alt="LinkedIn Icon" class="inline-block w-8 m-2 md:w-16" width="14rem" height="14rem"/>LinkedIn</a
+							><img src="img/LinkedInIcon.png" alt="LinkedIn Icon" class="inline-block w-8 m-2 md:w-16" width="64" height="64"/>LinkedIn</a
 						>
 					</li>
 					<li>
 						<a href="mailto:thomas@dargent.xyz" class="block text-nowrap">
-							<img src="img/emailIcon.png" alt="Email Icon" class="inline-block w-8 m-2 md:w-16 dark:bg-pink-600" width="14rem" height="14rem" />thomas@dargent.xyz</a>
+							<img src="img/emailIcon.png" alt="Email Icon" class="inline-block w-8 m-2 md:w-16 dark:bg-pink-600" width="64" height="64" />thomas@dargent.xyz</a>
 
 					</li>
 				</ul>

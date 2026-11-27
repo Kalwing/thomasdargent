@@ -1,15 +1,26 @@
-const flowers_path = require('../img/flowers.webp');
-const flowers = document.getElementById('flowers');
-flowers.setAttribute('src', flowers_path);
+// Decorative images only shown in dark mode: load them only once dark mode is on,
+// so light-mode visitors don't download them.
+const images = {
+	flowers: new URL('../img/flowers.webp', import.meta.url),
+	flowers_r: new URL('../img/flowers_r.webp', import.meta.url),
+	flowers_l: new URL('../img/flowers_l.webp', import.meta.url),
+	sakine: new URL('../img/sakine.webp', import.meta.url),
+};
 
-const flowers_r_path = require('../img/flowers_r.webp');
-const flowers_r = document.getElementById('flowers_r');
-flowers_r.setAttribute('src', flowers_r_path);
+const html = document.documentElement;
 
-const flowers_l_path = require('../img/flowers_l.webp');
-const flowers_l = document.getElementById('flowers_l');
-flowers_l.setAttribute('src', flowers_l_path);
+function loadDarkImages() {
+	if (!html.classList.contains('dark')) return false;
+	for (const [id, url] of Object.entries(images)) {
+		document.getElementById(id)?.setAttribute('src', url.href);
+	}
+	return true;
+}
 
-const sakine_path = require('../img/sakine.webp');
-const sakine = document.getElementById('sakine');
-sakine.setAttribute('src', sakine_path);
+if (!loadDarkImages()) {
+	// Wait for the theme switch to turn dark mode on
+	const observer = new MutationObserver(() => {
+		if (loadDarkImages()) observer.disconnect();
+	});
+	observer.observe(html, { attributes: true, attributeFilter: ['class'] });
+}
