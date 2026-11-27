@@ -11,9 +11,9 @@
 		<link rel="preconnect" href="https://fonts.googleapis.com">
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 		<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
-		<link rel="preload" href="./fonts/LeMurmure-Regular.woff2" as="font" type="font/woff2 " crossorigin="anonymous">
+		<link rel="preload" href="./fonts/LeMurmure-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous">
 		<link rel="stylesheet" href="build/tailwind.css"/>
-		<script type="module" src="js/ts/portfolio-gallery.ts" async></script>
+		<script type="module" src="js/ts/portfolio-gallery.ts"></script>
 		<script>
 			if (localStorage.getItem('dark-mode') === 'true' || (!('dark-mode' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
 				document.querySelector('html').classList.add('dark');
@@ -145,6 +145,7 @@
 				<div class="flex flex-wrap mt-2 mb-4 gap-6">
 					<div id="portfolioGallery"></div>
 				</div>
+			</div>
 		</section>
 		<section id="blog" aria-labelledby="blog-title" class="block min-h-[70vh] bg-gray-100 dark:bg-gray-1000 dark:border-t-2 dark:border-pink-600 dark:text-gray-200 px-6 py-16 sm:px-16 lg:pl-72 xl:pl-96">
 			<div>

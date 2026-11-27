@@ -1,9 +1,6 @@
 document.addEventListener('DOMContentLoaded', () => {
 	const lightSwitch = document.getElementById('light-switch');
-	if (localStorage.getItem('dark-mode') === 'true') {
-		lightSwitch.checked = true;
-		document.documentElement.classList.add('dark');
-	}
+	lightSwitch.checked = document.documentElement.classList.contains('dark');
 	console.log(lightSwitch);
 
 	lightSwitch.addEventListener('change', () => {
