@@ -47,6 +47,14 @@ def write_json_list(path: Path, quotes: list[dict], indent="\t"):
         raise
 
 
+def quote_tags(quote: dict) -> list[str]:
+    """A quote's "tag" is either one tag (string) or several (list of strings)."""
+    tag = quote.get("tag")
+    if isinstance(tag, list):
+        return [t for t in tag if t]
+    return [tag] if tag else []
+
+
 def load_inbox() -> list[dict]:
     return read_json_list(inbox_path())
 

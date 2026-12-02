@@ -33,7 +33,7 @@
 				"quote": "I try to avoid looking backward and keep looking upward."
 			}
 		],
-		"tag": "basic"
+		"tag": ["basic", "motivational"]
 	},
 	{
 		"lines": [
@@ -60,7 +60,7 @@
 				"quote": "Nous devons arrêter de croire que le sexisme est un problème de femmes; les hommes en sont les principaux auteurs, ils ont donc collectivement la responsabilité d'y mettre fin."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "feminism"]
 	},
 	{
 		"lines": [
@@ -69,7 +69,7 @@
 				"quote": "Chaque année 94000 femmes sont victimes de viols, 98% des auteurs sont des hommes."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "feminism"]
 	},
 	{
 		"lines": [
@@ -78,7 +78,7 @@
 				"quote": "EN FRANCE UNE FEMME MEURT TOUT LES TROIS JOURS SOUS LES COUPS DE SON CONJOINT"
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "feminism"]
 	},
 	{
 		"lines": [
@@ -87,7 +87,7 @@
 				"quote": "J'ai eu beaucoup de mal à écrire ce chapitre parce que la seule chose que j'avais envie d'écrire aux hommes tenait en quelques mots : Fermez la, Écoutez nous, Arrêtez d'être lâche face au sexisme, Arrêtez d'agresser sexuellement."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "feminism"]
 	},
 	{
 		"lines": [
@@ -105,7 +105,7 @@
 				"quote": "The real damage is done by those millions who want to 'survive.' The honest men who just want to be left in peace. [...] Safe?! From what? Life is always on the edge of death; [...] a little candle burns itself out just like a flaming torch does. I choose my own way to burn."
 			}
 		],
-		"tag": "basic"
+		"tag": ["basic", "antifascism"]
 	},
 	{
 		"lines": [
@@ -199,7 +199,7 @@
 				"quote": "Nah, Imma do my own thing."
 			}
 		],
-		"tag": "spiderman"
+		"tag": ["spiderman", "movie", "comics", "motivational"]
 	},
 	{
 		"lines": [
@@ -995,7 +995,7 @@
 				"quote": "Do or do not, there's no try."
 			}
 		],
-		"tag": "star_wars"
+		"tag": ["star_wars", "movie", "motivational"]
 	},
 	{
 		"lines": [
@@ -1423,7 +1423,7 @@
 				"quote": "The assumption that what currently exists must necessarily exist is the acid that corrodes all visionary thinking."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "anarchism"]
 	},
 	{
 		"lines": [
@@ -1432,7 +1432,7 @@
 				"quote": "If we do not do the impossible, we shall be faced with the unthinkable."
 			}
 		],
-		"tag": "basic"
+		"tag": ["basic", "motivational", "anarchism"]
 	},
 	{
 		"lines": [
@@ -1441,7 +1441,7 @@
 				"quote": "There are no hierarchies in nature other than those imposed by hierarchical modes of human thought, but rather differences merely in function between and within living things."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "anarchism"]
 	},
 	{
 		"lines": [
@@ -1450,7 +1450,7 @@
 				"quote": "What compels me to fight this society is, of course, outrage over injustice, a love of freedom, and a feeling of responsibility for perpetuating and enlarging the human spirit — its beauty, creativity, and latent capacity to improve the world."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "anarchism"]
 	},
 	{
 		"lines": [
@@ -1459,7 +1459,7 @@
 				"quote": "I do not care to come to terms with an irrational society that corrodes all that is valuable in humanity, that eats away at all that is beautiful and noble in the human experience."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "anarchism"]
 	},
 	{
 		"lines": [
@@ -1468,7 +1468,7 @@
 				"quote": "We are part of nature, a product of a long evolutionary journey. To some degree, we carry the ancient oceans in our blood. … Our brains and nervous systems did not suddenly spring into existence without long antecedents in natural history."
 			}
 		],
-		"tag": "basic"
+		"tag": ["basic", "anarchism"]
 	},
 	{
 		"lines": [
@@ -1477,7 +1477,7 @@
 				"quote": "That which we most prize as integral to our humanity - our extraordinary capacity to think on complex conceptual levels - can be traced back to the nerve network of primitive invertebrates, the ganglia of a mollusk, the spinal cord of a fish, the brain of an amphibian, and the cerebral cortex of a primate."
 			}
 		],
-		"tag": "basic"
+		"tag": ["basic", "anarchism"]
 	},
 	{
 		"lines": [
@@ -1486,7 +1486,7 @@
 				"quote": "We must consciously create our own world, not according to mindless customs and destructive prejudices, but according to the canons of reason, reflection, and discourse that uniquely belong to our own species."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "anarchism"]
 	},
 	{
 		"lines": [
@@ -1495,7 +1495,7 @@
 				"quote": "There can be no separation of the revolutionary process from the revolutionary goal. A society based on self-administration must be achieved by means of self-administration."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "anarchism"]
 	},
 	{
 		"lines": [
@@ -1504,7 +1504,7 @@
 				"quote": "An anarchist society, far from being a remote ideal, has become a precondition for the practice of ecological principles."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "anarchism"]
 	},
 	{
 		"lines": [
@@ -1513,7 +1513,7 @@
 				"quote": "We are confronted with the need not simply to improve society or alter it; we are confronted with the need to remake it."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "anarchism"]
 	},
 	{
 		"lines": [
@@ -1522,7 +1522,7 @@
 				"quote": "The great project of our time must be to open the other eye: to see all-sidedly and wholly, to heal and transcend the cleavage between humanity and nature."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "anarchism"]
 	},
 	{
 		"lines": [
@@ -1531,7 +1531,7 @@
 				"quote": "Life is an escalator: You can move forward or backward; you can not remain still."
 			}
 		],
-		"tag": "basic"
+		"tag": ["basic", "motivational"]
 	},
 	{
 		"lines": [
@@ -1540,7 +1540,7 @@
 				"quote": "Sometimes taking a leap forward means leaving a few things behind."
 			}
 		],
-		"tag": "basic"
+		"tag": ["basic", "movie", "motivational"]
 	},
 	{
 		"lines": [
@@ -1549,7 +1549,7 @@
 				"quote": "If you don't like how the table is set, turn over the table."
 			}
 		],
-		"tag": "basic"
+		"tag": ["basic", "movie"]
 	},
 	{
 		"lines": [
@@ -1603,7 +1603,7 @@
 				"quote": "‘I wish it need not have happened in my time,’ said Frodo. ‘lmao’ said Gandalf, ‘well it has.’"
 			}
 		],
-		"tag": "meme"
+		"tag": ["meme", "lord_of_the_ring"]
 	},
 	{
 		"lines": [
@@ -1648,7 +1648,7 @@
 				"quote": "Courage is found in unlikely places."
 			}
 		],
-		"tag": "lord_of_the_ring"
+		"tag": ["lord_of_the_ring", "motivational"]
 	},
 	{
 		"lines": [
@@ -1666,7 +1666,7 @@
 				"quote": "Where there's life there's hope."
 			}
 		],
-		"tag": "lord_of_the_ring"
+		"tag": ["lord_of_the_ring", "motivational"]
 	},
 	{
 		"lines": [
@@ -1693,7 +1693,7 @@
 				"quote": "You can easily return to the past, but no one is there anymore"
 			}
 		],
-		"tag": "basic"
+		"tag": ["basic", "existential"]
 	},
 	{
 		"lines": [
@@ -1720,7 +1720,7 @@
 				"quote": "The challenge of modernity is to live without illusions and without becoming disillusioned."
 			}
 		],
-		"tag": "basic"
+		"tag": ["basic", "existential"]
 	},
 	{
 		"lines": [
@@ -1738,7 +1738,7 @@
 				"quote": "The only way out is through."
 			}
 		],
-		"tag": "basic"
+		"tag": ["basic", "motivational"]
 	},
 	{
 		"lines": [
@@ -1747,7 +1747,7 @@
 				"quote": "There is nowhere to go but everywhere. So just keep rolling under the star."
 			}
 		],
-		"tag": "basic"
+		"tag": ["basic", "motivational"]
 	},
 	{
 		"lines": [
@@ -1756,7 +1756,7 @@
 				"quote": "Yes chef. Say it back."
 			}
 		],
-		"tag": "the_bear"
+		"tag": ["the_bear", "movie"]
 	},
 	{
 		"lines": [
@@ -1765,7 +1765,7 @@
 				"quote": "You’re watching the fire and you’re thinking, ‘if I don't do anything…this place will burn down and all my anxiety will go away with it.‘"
 			}
 		],
-		"tag": "the_bear"
+		"tag": ["the_bear", "movie"]
 	},
 	{
 		"lines": [
@@ -1774,7 +1774,7 @@
 				"quote": "You can spend all the time in the world in here, but if you don't spend enough time out there..."
 			}
 		],
-		"tag": "the_bear"
+		"tag": ["the_bear", "movie"]
 	},
 	{
 		"lines": [
@@ -1792,7 +1792,7 @@
 				"quote": "No amount of good is worth how terrible this feels."
 			}
 		],
-		"tag": "the_bear"
+		"tag": ["the_bear", "movie"]
 	},
 	{
 		"lines": [
@@ -1801,7 +1801,7 @@
 				"quote": "This Is A Delicate F*cking Ecosystem!"
 			}
 		],
-		"tag": "the_bear"
+		"tag": ["the_bear", "movie"]
 	},
 	{
 		"lines": [
@@ -1908,7 +1908,7 @@
 				"quote": "Pas de fachos dans nos quartiers, Pas de quartiers pour les fachos"
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "antifascism"]
 	},
 	{
 		"lines": [
@@ -1917,7 +1917,7 @@
 				"quote": "Pétain revient, t'as oublié tes chiens !"
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "antifascism"]
 	},
 	{
 		"lines": [
@@ -1926,7 +1926,7 @@
 				"quote": "Siamo tutti antifascisti !"
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "antifascism"]
 	},
 	{
 		"lines": [
@@ -1935,7 +1935,7 @@
 				"quote": "Pas d'répit pour les racistes, action, action antifasciste !"
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "antifascism"]
 	},
 	{
 		"lines": [
@@ -1944,7 +1944,7 @@
 				"quote": " Ami si tu tombes, mille amis sortent de l'ombre"
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "antifascism"]
 	},
 	{
 		"lines": [
@@ -1962,7 +1962,7 @@
 				"quote": "Si l'ont m'apprenais que la fin du monde est pour demain, je planterais quand même un pommier."
 			}
 		],
-		"tag": "basic"
+		"tag": ["basic", "motivational"]
 	},
 	{
 		"lines": [
@@ -1971,7 +1971,7 @@
 				"quote": "Il ne s'agit pas de savoir si l'on doit vivre ou mourir, aimer ou haïr. Il s'agit de savoir : au nom de quoi ?"
 			}
 		],
-		"tag": "basic"
+		"tag": ["basic", "existential"]
 	},
 	{
 		"lines": [
@@ -1980,7 +1980,7 @@
 				"quote": "Les jours se ressemblent tous et il n'est pas facile de les compter."
 			}
 		],
-		"tag": "basic"
+		"tag": ["basic", "existential"]
 	},
 	{
 		"lines": [
@@ -1989,7 +1989,7 @@
 				"quote": "Ainsi commence le fascisme. Il ne dit jamais son nom, il rampe, il flotte, quand il montre le bout de son nez, on dit : C'est lui ? Vous croyez ? Il ne faut rien exagérer ! Et puis un jour on le prend dans la gueule et il est trop tard pour l'expulser."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "antifascism"]
 	},
 	{
 		"lines": [
@@ -1998,7 +1998,7 @@
 				"quote": "Le fascisme n'est pas le contraire de la démocratie, mais son évolution par temps de crise."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "antifascism"]
 	},
 	{
 		"lines": [
@@ -2007,7 +2007,7 @@
 				"quote": "J'ai vu les démocraties intervenir contre à peu près tout, sauf contre le fascisme."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "antifascism"]
 	},
 	{
 		"lines": [
@@ -2034,7 +2034,7 @@
 				"quote": "Could you look an animal in the eyes and say to it: ‘My appetite is more important than your suffering’?"
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "vegan"]
 	},
 	{
 		"lines": [
@@ -2052,7 +2052,7 @@
 				"quote": "Now I can look at you in peace; I don’t eat you anymore."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "vegan"]
 	},
 	{
 		"lines": [
@@ -2061,7 +2061,7 @@
 				"quote": "Being vegan helped me realise I can say and do what I believe is right. That’s powerful."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "vegan"]
 	},
 	{
 		"lines": [
@@ -2070,7 +2070,7 @@
 				"quote": "The worst sin towards our fellow creatures is not to hate them but to be indifferent to them: that’s the essence of humanity."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "vegan"]
 	},
 	{
 		"lines": [
@@ -2079,7 +2079,7 @@
 				"quote": "To you, it is just a meal. To them, it is existence itself."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "vegan"]
 	},
 	{
 		"lines": [
@@ -2088,7 +2088,7 @@
 				"quote": "If vegans went vegan to feel superior and special, we wouldn’t encourage everyone else to do it. Which is it? Are we preaching and pressuring or doing it for our own egos?"
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "vegan"]
 	},
 	{
 		"lines": [
@@ -2097,7 +2097,7 @@
 				"quote": "Three times a day I remind myself that I value life and do not want to cause pain or to kill other living beings. That is why I eat the way I do."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "vegan"]
 	},
 	{
 		"lines": [
@@ -2106,7 +2106,7 @@
 				"quote": "Veganism is not “a sacrifice.” It is a joy."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "vegan"]
 	},
 	{
 		"lines": [
@@ -2115,7 +2115,7 @@
 				"quote": "If you think eating meat is just a personal choice, you’re forgetting someone."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "vegan"]
 	},
 	{
 		"lines": [
@@ -2124,7 +2124,7 @@
 				"quote": "The more we understand about life, in general, the more we value the lives of all creatures."
 			}
 		],
-		"tag": "basic"
+		"tag": ["basic", "vegan"]
 	},
 	{
 		"lines": [
@@ -2133,7 +2133,7 @@
 				"quote": "Embrace compassion without exception."
 			}
 		],
-		"tag": "basic"
+		"tag": ["basic", "vegan"]
 	},
 	{
 		"lines": [
@@ -2142,7 +2142,7 @@
 				"quote": "Animals are not voiceless, you are not listening."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "vegan"]
 	},
 	{
 		"lines": [
@@ -2151,7 +2151,7 @@
 				"quote": "Anything you can do, I can do vegan."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "vegan"]
 	},
 	{
 		"lines": [
@@ -2160,7 +2160,7 @@
 				"quote": "We’ll stop using straws to save fish, but won’t stop eating fish to save fish."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "vegan"]
 	},
 	{
 		"lines": [
@@ -2169,7 +2169,7 @@
 				"quote": "Happiness is finding out there are vegan options."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "vegan"]
 	},
 	{
 		"lines": [
@@ -2178,7 +2178,7 @@
 				"quote": "Fish are friends. Not food."
 			}
 		],
-		"tag": "basic"
+		"tag": ["basic", "movie", "vegan"]
 	},
 	{
 		"lines": [
@@ -2187,7 +2187,7 @@
 				"quote": "Veganism is a stepping stone: although it’s the single simplest thing that we can do to have the largest positive impact, it’s by no means the only thing that we can do."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "vegan"]
 	},
 	{
 		"lines": [
@@ -2196,7 +2196,7 @@
 				"quote": "We are, quite literally, gambling with the future of our planet – for the sake of hamburgers."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "vegan"]
 	},
 	{
 		"lines": [
@@ -2205,7 +2205,7 @@
 				"quote": "There is something about veganism that is not easy, but the difficulty is not inherent in veganism, but in our culture."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "vegan"]
 	},
 	{
 		"lines": [
@@ -2214,7 +2214,7 @@
 				"quote": "When the people are being beaten with a stick, they are not much happier if it is called the People's Stick."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "anarchism"]
 	},
 	{
 		"lines": [
@@ -2223,7 +2223,7 @@
 				"quote": "If voting changed anything they would make it illegal."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "anarchism"]
 	},
 	{
 		"lines": [
@@ -2232,7 +2232,7 @@
 				"quote": "So I decided to become a midwife… I wanted to deliver a thousand babies. And as each one arrives, especially the little girls, I’ll be there first to whisper into her tender little ear: REBEL! REBEL!"
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "anarchism"]
 	},
 	{
 		"lines": [
@@ -2241,7 +2241,7 @@
 				"quote": "The only way to deal with an unfree world is to become so absolutely free that your very existence is an act of rebellion."
 			}
 		],
-		"tag": "basic"
+		"tag": ["basic", "motivational", "existential"]
 	},
 	{
 		"lines": [
@@ -2250,7 +2250,7 @@
 				"quote": "If I can't dance, I don't want to be part of your revolution."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "anarchism"]
 	},
 	{
 		"lines": [
@@ -2268,7 +2268,7 @@
 				"quote": "I want freedom, the right to self-expression, everybody's right to beautiful, radiant things."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "anarchism"]
 	},
 	{
 		"lines": [
@@ -2277,7 +2277,7 @@
 				"quote": "The urge to destroy is a creative urge."
 			}
 		],
-		"tag": "basic"
+		"tag": ["basic", "anarchism"]
 	},
 	{
 		"lines": [
@@ -2322,7 +2322,7 @@
 				"quote": "I die as I have lived. An anarchist. Owing allegiance to neither God nor man."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "anarchism"]
 	},
 	{
 		"lines": [
@@ -2331,7 +2331,7 @@
 				"quote": "Murder is a crime, unless it was done by a police man."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "lyric"]
 	},
 	{
 		"lines": [
@@ -2340,7 +2340,7 @@
 				"quote": "Society will only be free when the last capitalist is hung by the entrails of the last bureaucrat"
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "anarchism"]
 	},
 	{
 		"lines": [
@@ -2349,7 +2349,7 @@
 				"quote": "We have always lived in slums and holes in the wall. We will know how to accommodate ourselves for a while. For you must not forget that we can also build. It is we who built these palaces and cities, here in Spain and America and everywhere. We, the workers. We can build others to take their place. And better ones. We are not in the least afraid of ruins. We are going to inherit the earth; there is not the slightest doubt about that. The bourgeoisie might blast and ruin its own world before it leaves the stage of history. We carry a new world here, in our hearts. That world is growing in this minute."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "anarchism"]
 	},
 	{
 		"lines": [
@@ -2367,7 +2367,7 @@
 				"quote": "When the prison, stake or scaffold can no longer silence the voice of the protesting minority, progress moves on a step, but not until then."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "anarchism"]
 	},
 	{
 		"lines": [
@@ -2403,7 +2403,7 @@
 				"quote": "Resignation is death. Life is revolt."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "anarchism"]
 	},
 	{
 		"lines": [
@@ -2439,7 +2439,7 @@
 				"quote": "The state is nothing more than the sum total of the liberties denied to the individual by a society."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "anarchism"]
 	},
 	{
 		"lines": [
@@ -2466,7 +2466,7 @@
 				"quote": "We anarchists do not want to emancipate the people; we want the people to emancipate themselves."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "anarchism"]
 	},
 	{
 		"lines": [
@@ -2484,7 +2484,7 @@
 				"quote": "To revolt is a natural tendency of life. Even a worm turns against the foot that crushes it. In general, the vitality and relative dignity of an animal can be measured by the intensity of its instinct to revolt."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "anarchism"]
 	},
 	{
 		"lines": [
@@ -2493,7 +2493,7 @@
 				"quote": "by striving to do the impossible, man has always achieved what is possible. those who have cautiously done no more than they believed possible have never taken a single step forward."
 			}
 		],
-		"tag": "basic"
+		"tag": ["basic", "motivational", "anarchism"]
 	},
 	{
 		"lines": [
@@ -2502,7 +2502,7 @@
 				"quote": "The domination of nature by man stems from the very real domination of human by human"
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "anarchism"]
 	},
 	{
 		"lines": [
@@ -2533,7 +2533,7 @@
 				"quote": "Plus l'homme est féroce envers la bête, plus il est rampant devant les hommes qui le dominent."
 			}
 		],
-		"tag": "basic"
+		"tag": ["basic", "vegan", "anarchism"]
 	},
 	{
 		"lines": [
@@ -2542,7 +2542,7 @@
 				"quote": "C'est que le pouvoir est maudit, et c'est pour cela que je suis anarchiste."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "anarchism"]
 	},
 	{
 		"lines": [
@@ -2551,7 +2551,7 @@
 				"quote": "Ce n'est pas une miette de pain, c'est la moisson du monde entier qu'il faut à la race humaine, sans exploiteur et sans exploité."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "anarchism"]
 	},
 	{
 		"lines": [
@@ -2560,7 +2560,7 @@
 				"quote": "Quand la foule aujourd'hui muette, Comme l'Océan grondera, Qu'à mourir elle sera prête, La Commune se lèvera."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "anarchism"]
 	},
 	{
 		"lines": [
@@ -2569,7 +2569,7 @@
 				"quote": "Je suis ambitieuse pour l’humanité; moi, je voudrais que tout le monde fût artiste, assez poète pour que la vanité humaine disparût."
 			}
 		],
-		"tag": "basic"
+		"tag": ["basic", "anarchism"]
 	},
 	{
 		"lines": [
@@ -2578,7 +2578,7 @@
 				"quote": "Pretending that we live doesn't make us alive."
 			}
 		],
-		"tag": "lyric"
+		"tag": ["lyric", "existential"]
 	},
 	{
 		"lines": [
@@ -2587,7 +2587,7 @@
 				"quote": "Day is just a collection of hours."
 			}
 		],
-		"tag": "basic"
+		"tag": ["basic", "existential"]
 	},
 	{
 		"lines": [
@@ -2623,7 +2623,7 @@
 				"quote": "What is it in us that turns a deaf ear to the cries of human suffering?"
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "lyric"]
 	},
 	{
 		"lines": [
@@ -2632,7 +2632,7 @@
 				"quote": "Where do you expect us to go when the bombs fall?"
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "lyric"]
 	},
 	{
 		"lines": [
@@ -2646,20 +2646,11 @@
 	{
 		"lines": [
 			{
-				"author": "System of a Down",
-				"quote": "Always want to play but you never want to lose."
-			}
-		],
-		"tag": "lyric"
-	},
-	{
-		"lines": [
-			{
 				"author": "Rage Against the Machine",
 				"quote": "Yes I know my enemies. They're the teachers who taught me to fight me, compromise, conformity, assimilation, submission, ignorance, hypocrisy, brutality, the elite, all of which are American dreams."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "lyric"]
 	},
 	{
 		"lines": [
@@ -2668,7 +2659,7 @@
 				"quote": "It has to start somewhere, it has to start sometime, what better place than here? What better time than now?"
 			}
 		],
-		"tag": "lyric"
+		"tag": ["lyric", "motivational"]
 	},
 	{
 		"lines": [
@@ -2686,7 +2677,7 @@
 				"quote": "Is all the world jails and churches?"
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "lyric"]
 	},
 	{
 		"lines": [
@@ -2794,7 +2785,7 @@
 				"quote": "I'm scared that I'm not making enough memories."
 			}
 		],
-		"tag": "basic"
+		"tag": ["basic", "existential"]
 	},
 	{
 		"lines": [
@@ -2821,7 +2812,7 @@
 				"quote": "Sometime Depressed But Always Antifascist"
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "antifascism"]
 	},
 	{
 		"lines": [
@@ -2839,7 +2830,7 @@
 				"quote": "You don't hate mondays, you hate the pain of existence."
 			}
 		],
-		"tag": "date",
+		"tag": ["date", "existential"],
 		"date": "0 */*/*"
 	},
 	{
@@ -2862,7 +2853,7 @@
 				"quote": "But I won't quit."
 			}
 		],
-		"tag": "basic"
+		"tag": ["basic", "motivational"]
 	},
 	{
 		"lines": [
@@ -2875,7 +2866,7 @@
 				"quote": "Suffering is a choice."
 			}
 		],
-		"tag": "basic"
+		"tag": ["basic", "motivational"]
 	},
 	{
 		"lines": [
@@ -2902,7 +2893,7 @@
 				"quote": "Some days aren't worth the trouble. I'd rather go straight on to tomorrow."
 			}
 		],
-		"tag": "meme"
+		"tag": ["meme", "existential"]
 	},
 	{
 		"lines": [
@@ -2945,15 +2936,6 @@
 			{
 				"author": "",
 				"quote": "Promise me one thing - don't take me home until I'm drunk."
-			}
-		],
-		"tag": "movie"
-	},
-	{
-		"lines": [
-			{
-				"author": "Hitchcock",
-				"quote": "Did you ever have the feeling that you were being watched?"
 			}
 		],
 		"tag": "movie"
@@ -3019,7 +3001,7 @@
 				"quote": "You don't want to see anyone, or to talk, or to think, nor to go out, or move."
 			}
 		],
-		"tag": "movie"
+		"tag": ["movie", "existential"]
 	},
 	{
 		"lines": [
@@ -3046,7 +3028,7 @@
 				"quote": "What if God just put us here for his own entertainment?"
 			}
 		],
-		"tag": "movie"
+		"tag": ["movie", "existential"]
 	},
 	{
 		"lines": [
@@ -3073,7 +3055,7 @@
 				"quote": "He's simply passing time without actually living his life. In other words, he's not really even alive."
 			}
 		],
-		"tag": "movie"
+		"tag": ["movie", "existential"]
 	},
 	{
 		"lines": [
@@ -3122,7 +3104,7 @@
 				"quote": "Personal reasons."
 			}
 		],
-		"tag": "movie"
+		"tag": ["movie", "existential"]
 	},
 	{
 		"lines": [
@@ -3131,7 +3113,7 @@
 				"quote": "A little older, a little more confused."
 			}
 		],
-		"tag": "movie"
+		"tag": ["movie", "existential"]
 	},
 	{
 		"lines": [
@@ -3140,7 +3122,7 @@
 				"quote": "One day the sadness will end."
 			}
 		],
-		"tag": "movie"
+		"tag": ["movie", "existential"]
 	},
 	{
 		"lines": [
@@ -3220,7 +3202,7 @@
 				"quote": "What a great time to be alive if you love the theater of the absurd."
 			}
 		],
-		"tag": "basic"
+		"tag": ["basic", "existential"]
 	},
 	{
 		"lines": [
@@ -3238,7 +3220,7 @@
 				"quote": "I have nothing to offer anyone except my own confusion."
 			}
 		],
-		"tag": "basic"
+		"tag": ["basic", "existential"]
 	},
 	{
 		"lines": [
@@ -3247,7 +3229,7 @@
 				"quote": "Waking up was the worst idea."
 			}
 		],
-		"tag": ""
+		"tag": "existential"
 	},
 	{
 		"lines": [
@@ -3256,7 +3238,7 @@
 				"quote": "I accept what I can't control."
 			}
 		],
-		"tag": "basic"
+		"tag": ["basic", "motivational"]
 	},
 	{
 		"lines": [
@@ -3265,7 +3247,7 @@
 				"quote": "I'm scared this is all I will ever be."
 			}
 		],
-		"tag": ""
+		"tag": "existential"
 	},
 	{
 		"lines": [
@@ -3292,7 +3274,7 @@
 				"quote": "Don't give up now... I think I see a light."
 			}
 		],
-		"tag": ""
+		"tag": ["motivational"]
 	},
 	{
 		"lines": [
@@ -3310,7 +3292,7 @@
 				"quote": "...And this man can protect it. For he is now cosmically aware!"
 			}
 		],
-		"tag": ""
+		"tag": "comics"
 	},
 	{
 		"lines": [
@@ -3364,7 +3346,7 @@
 				"quote": "Turns out my life purpose isn't to be as small and silent and accommodating as possible."
 			}
 		],
-		"tag": "basic"
+		"tag": ["basic", "motivational"]
 	},
 	{
 		"lines": [
@@ -3373,7 +3355,7 @@
 				"quote": "Be kind to yourself. Be kind to the earth. Be kind to others."
 			}
 		],
-		"tag": "basic"
+		"tag": ["basic", "motivational"]
 	},
 	{
 		"lines": [
@@ -3452,7 +3434,7 @@
 				"quote": "Then make it small."
 			}
 		],
-		"tag": "man_of_steel"
+		"tag": ["man_of_steel", "movie", "comics", "motivational"]
 	},
 	{
 		"lines": [
@@ -3488,7 +3470,7 @@
 				"quote": "Are you well? Do you have brain damage?"
 			}
 		],
-		"tag": "comics"
+		"tag": ["comics", "movie"]
 	},
 	{
 		"lines": [
@@ -3506,7 +3488,7 @@
 				"quote": "It's November 10th now. There is a circulatory system walking through the kitchen"
 			}
 		],
-		"tag": "date",
+		"tag": ["date", "meme"],
 		"date": "* 10/11/*"
 	},
 	{
@@ -3516,7 +3498,7 @@
 				"quote": "Salut everybody tout le monde ! Ca y est c'est mardi, c'est bientôt le week-end !"
 			}
 		],
-		"tag": "date",
+		"tag": ["date", "meme"],
 		"date": "1 */*/*"
 	},
 	{
@@ -3526,7 +3508,7 @@
 				"quote": "When I choose to see the good side of things, I'm not being naive. It is strategic and necessary. It's how I've learned to survive through everything."
 			}
 		],
-		"tag": "movie"
+		"tag": ["movie", "motivational"]
 	},
 	{
 		"lines": [
@@ -3535,7 +3517,7 @@
 				"quote": "i can't do this anymore! i mean i can, and i will, obviously. but i can't fucking do this anymore!"
 			}
 		],
-		"tag": "meme"
+		"tag": ["meme", "existential"]
 	},
 	{
 		"lines": [{ "author": "", "quote": "Oh Christ, It's THIS ASSHOLE AGAIN" }],
@@ -3548,7 +3530,7 @@
 				"quote": "\"Everyone keeps telling me how my story is supposed to go.\""
 			}
 		],
-		"tag": "spiderman"
+		"tag": ["spiderman", "movie", "comics"]
 	},
 	{
 		"lines": [
@@ -3557,7 +3539,7 @@
 				"quote": "Wherever you go from here, you have to promise to take care of that little boy for me. Make sure he never forgets where he came from. And he never doubts that he's loved. And never lets anyone tell him that he doesn't belong there."
 			}
 		],
-		"tag": "spiderman"
+		"tag": ["spiderman", "movie", "comics"]
 	},
 	{
 		"lines": [
@@ -3566,7 +3548,7 @@
 				"quote": "\"Taking a crap on the establishment. I salute you.\""
 			}
 		],
-		"tag": "spiderman"
+		"tag": ["spiderman", "movie", "comics"]
 	},
 	{
 		"lines": [
@@ -3602,7 +3584,7 @@
 				"quote": "A scar does not form on the dying. A scar means, I survived"
 			}
 		],
-		"tag": "basic"
+		"tag": ["basic", "motivational"]
 	},
 	{
 		"lines": [
@@ -3638,7 +3620,7 @@
 				"quote": "Nothing is more important than stopping fascism, because fascism is gonna stop us all."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "antifascism"]
 	},
 	{
 		"lines": [
@@ -3674,7 +3656,7 @@
 				"quote": "Politicians argue for their own cause. Generals talk of peace but they want war"
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "lyric"]
 	},
 	{
 		"lines": [
@@ -3692,7 +3674,7 @@
 				"quote": "Rise to live, don't die to sleep. Fight for your life, don't give up the fight"
 			}
 		],
-		"tag": "lyric"
+		"tag": ["lyric", "motivational"]
 	},
 	{
 		"lines": [
@@ -3701,7 +3683,7 @@
 				"quote": "The great divide between the rich and the poor/ The powerful and the weak/ The haves and the have-nots/ It's a world of contradictions"
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "lyric"]
 	},
 	{
 		"lines": [
@@ -3916,7 +3898,7 @@
 				"quote": "On ira, S'aimer sur les barricades, Cramer toute la capitale, S'tenir la main sur les toits, Mais promis c'est amical, Mais promis c'est amical."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "lyric"]
 	},
 	{
 		"lines": [
@@ -4033,7 +4015,7 @@
 				"quote": "I define success as not working, and I live like a king"
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "lyric"]
 	},
 	{
 		"lines": [
@@ -4060,7 +4042,7 @@
 				"quote": "Lancer un pavé dans la mare ou une vitrine, c'est tout c'qui reste quand le dialogue est rompu."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "lyric"]
 	},
 	{
 		"lines": [
@@ -4069,7 +4051,7 @@
 				"quote": "On les a taxés d'incivisme et d'ignorance (Comme d'hab'), ils ont répondu par la légitime violence (Eh ouais)."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "lyric"]
 	},
 	{
 		"lines": [
@@ -4078,7 +4060,7 @@
 				"quote": "Summer has come and passed, the innocent can never last, wake me up when September ends."
 			}
 		],
-		"tag": "date",
+		"tag": ["date", "lyric"],
 		"date": "* */9/*"
 	},
 	{
@@ -4097,7 +4079,7 @@
 				"quote": "I'm going out fighting, Like lightning, I'm thunder and the rain."
 			}
 		],
-		"tag": "lyric"
+		"tag": ["lyric", "motivational"]
 	},
 	{
 		"lines": [
@@ -4133,7 +4115,7 @@
 				"quote": "Pourquoi tu joues les rebelles avec des idées toutes faites, si quand tu croises ton patron tu penses qu'à faire des courbettes ?"
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "lyric"]
 	},
 	{
 		"lines": [
@@ -4178,7 +4160,7 @@
 				"quote": "Mais qu'ils ont de la chance, d'avoir quitté ce monde; Bien sûr, ils nous manquent, mais quelle bénédiction."
 			}
 		],
-		"tag": "lyric"
+		"tag": ["lyric", "existential"]
 	},
 	{
 		"lines": [
@@ -4187,7 +4169,7 @@
 				"quote": "La vie me va comme un gant d'boxe, et je refuse de rester au sol en attendant le décompte; L'amour me sauvera, j'serai jamais sauvé par le gong."
 			}
 		],
-		"tag": "lyric"
+		"tag": ["lyric", "motivational"]
 	},
 	{
 		"lines": [
@@ -4196,7 +4178,7 @@
 				"quote": "Je rentre dans l'arène, dans la ronde; La mort me donnera raison de ce monde."
 			}
 		],
-		"tag": "lyric"
+		"tag": ["lyric", "existential"]
 	},
 	{
 		"lines": [
@@ -4259,7 +4241,7 @@
 				"quote": "J'suis intenable, j'suis increvable; Peu importe, j'ai d'la force, tout est possible, tout est faisable."
 			}
 		],
-		"tag": "lyric"
+		"tag": ["lyric", "motivational"]
 	},
 	{
 		"lines": [
@@ -4277,7 +4259,7 @@
 				"quote": "The price of your greed is your son and your daughter, what you gon' do when there's blood in the water?"
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "lyric"]
 	},
 	{
 		"lines": [
@@ -4295,7 +4277,7 @@
 				"quote": "When the last tree's fallen, the animal can't hide, money won't solve it : what's your alibi?"
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "lyric"]
 	},
 	{
 		"lines": [
@@ -4322,7 +4304,7 @@
 				"quote": "Is it time to speak up or time for silence?\\nTime for peace or is it time for violence?\\nIs there anybody out there that's payin' attention?"
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "lyric"]
 	},
 	{
 		"lines": [
@@ -4331,7 +4313,7 @@
 				"quote": "Do you have enough love in your heart, to go and get your hands dirty?"
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "lyric"]
 	},
 	{
 		"lines": [
@@ -4340,7 +4322,7 @@
 				"quote": "Or maybe, tear it apart.\\nStart with assumption, that a million people are smart,\\nSmarter than one."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "lyric"]
 	},
 	{
 		"lines": [
@@ -4349,7 +4331,7 @@
 				"quote": "We are the queer ! We are the whore !\\nAmmunition in the class war; We are worker, We love our queen, We sacrifice."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "lyric"]
 	},
 	{
 		"lines": [
@@ -4358,7 +4340,7 @@
 				"quote": "We are the whore ! We are the queer !"
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "lyric"]
 	},
 	{
 		"lines": [
@@ -4367,7 +4349,7 @@
 				"quote": "I think that our kids will probably see the end of humanity as we know it, cause this world’s about to blow it."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "lyric"]
 	},
 	{
 		"lines": [
@@ -4376,7 +4358,7 @@
 				"quote": "Will they see what they saw in ancient Rome, the destruction of the home? Will they see the end of civility?"
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "lyric"]
 	},
 	{
 		"lines": [
@@ -4394,7 +4376,7 @@
 				"quote": "History is just an alibi; It’s believing every lie man has ever dared to write."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "lyric"]
 	},
 	{
 		"lines": [
@@ -4448,7 +4430,7 @@
 				"quote": "Ah, c'qui compte c'est pas l'arrivée, c'est la quête."
 			}
 		],
-		"tag": "lyric"
+		"tag": ["lyric", "motivational"]
 	},
 	{
 		"lines": [
@@ -4457,7 +4439,7 @@
 				"quote": "Quand t'as l'désert à traverser, il y a rien à faire, sauf d'avancer."
 			}
 		],
-		"tag": "lyric"
+		"tag": ["lyric", "motivational"]
 	},
 	{
 		"lines": [
@@ -4466,7 +4448,7 @@
 				"quote": "En vrai, tu peux pas tout contrôler faut que tu l'acceptes; Être heureux, c'est comme le reste, faut d'abord apprendre à l'être, je sais."
 			}
 		],
-		"tag": "lyric"
+		"tag": ["lyric", "motivational"]
 	},
 	{
 		"lines": [
@@ -4494,7 +4476,7 @@
 				"quote": "It's like you told me, go forward slowly, it's not a race to the end."
 			}
 		],
-		"tag": "lyric"
+		"tag": ["lyric", "motivational"]
 	},
 	{
 		"lines": [
@@ -4575,7 +4557,7 @@
 				"quote": "Such a lonely day should be banned; It's a day that I can't stand."
 			}
 		],
-		"tag": "lyric"
+		"tag": ["lyric", "existential"]
 	},
 	{
 		"lines": [
@@ -4638,7 +4620,7 @@
 				"quote": "I just wanna sleep forever; Never see tomorrow or lead or follow,\\nI don't wanna work forever; Know what I know or beg or borrow."
 			}
 		],
-		"tag": "lyric"
+		"tag": ["lyric", "existential"]
 	},
 	{
 		"lines": [
@@ -4647,7 +4629,7 @@
 				"quote": "Bon anniversaire les p'tits Indiens ! Bon anniversaire les p'tits cow-boys ! Venez chanter et danser avec tous vos copains. Ici tout est permis, on s'amuse bien !"
 			}
 		],
-		"tag": "date",
+		"tag": ["date", "meme"],
 		"date": "* 18/01/*"
 	},
 	{
@@ -4657,7 +4639,7 @@
 				"quote": "Enjoy Christmas 'cause it's your last \\n No shopping sprees \\n No more presents under dead trees \\n St Nick is dead but we don't grieve \\n We celebrate the last Christmas eve!"
 			}
 		],
-		"tag": "date",
+		"tag": ["date", "lyric"],
 		"date": "* 24/12/*"
 	},
 	{
@@ -4667,7 +4649,7 @@
 				"quote": "There's a crack in everything, that's how the light gets in."
 			}
 		],
-		"tag": "basic"
+		"tag": ["basic", "motivational"]
 	},
 	{
 		"lines": [
@@ -4694,7 +4676,7 @@
 				"quote": "this does not help your cause - guy who hates you and your cause"
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "meme"]
 	},
 	{
 		"lines": [
@@ -4703,7 +4685,7 @@
 				"quote": "La retraite a 60 ans et le kebab a 5€"
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "meme"]
 	},
 	{
 		"lines": [
@@ -4829,7 +4811,7 @@
 				"quote": "The trail will test you. Force you to move beyond the pain, the fear, the failure. Until you become one with the killer itself. Remember, hesitation will draw  danger to you likee fire. But trust the path you choose...  and it will protect you. Even in darkness. As long as you listen. Always listen."
 			}
 		],
-		"tag": "movie"
+		"tag": ["movie", "motivational"]
 	},
 	{
 		"lines": [
@@ -4838,7 +4820,7 @@
 				"quote": "your worst sin is that you have destroyed and betrayed yourself for -nothing-"
 			}
 		],
-		"tag": "basic"
+		"tag": ["basic", "existential"]
 	},
 	{
 		"lines": [
@@ -4847,7 +4829,7 @@
 				"quote": "Life is not about what you deserve, It's about how you deal with what you get"
 			}
 		],
-		"tag": "basic"
+		"tag": ["basic", "motivational"]
 	},
 	{
 		"lines": [
@@ -4856,7 +4838,7 @@
 				"quote": "Shepard."
 			}
 		],
-		"tag": "date",
+		"tag": ["date", "mass_effect"],
 		"date": "* 07/11/*"
 	}
 ]

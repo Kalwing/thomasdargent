@@ -6,7 +6,7 @@ import re
 from collections import Counter
 from pathlib import Path
 from flask import Blueprint, render_template, request, redirect, url_for, current_app, abort
-from .quote_store import load_inbox, add_to_inbox
+from .quote_store import load_inbox, add_to_inbox, quote_tags
 
 bp = Blueprint("admin", __name__)
 
@@ -18,7 +18,7 @@ def known_tags() -> list[str]:
     path = Path(current_app.static_folder) / "data/quotes.json"
     with open(path, "r", encoding="utf-8") as file:
         quotes = json.load(file) + load_inbox()
-    counts = Counter(q["tag"] for q in quotes if q["tag"])
+    counts = Counter(tag for q in quotes for tag in quote_tags(q))
     return [tag for tag, _ in counts.most_common()]  # most used first
 
 
@@ -53,10 +53,17 @@ def smart_quotes(text: str) -> str:
     return "".join(out)
 
 
+def tags_from_form(form) -> list[str]:
+    """Ticked known tags, then the new ones typed in (comma or space separated), deduplicated."""
+    typed = re.split(r"[,\s]+", form.get("new_tags", ""))
+    tags = (tag.strip().lower() for tag in form.getlist("tag") + typed)
+    return list(dict.fromkeys(tag for tag in tags if tag))
+
+
 def quote_from_form(form) -> tuple[dict, list[str]]:
     """Build a quote object from the form, and the list of errors (empty if valid)."""
     errors = []
-    tag = form.get("tag", "").strip().lower()
+    tags = tags_from_form(form)
     date = form.get("date", "").strip()
     lines = []
     for author, text in zip(form.getlist("author"), form.getlist("quote")):
@@ -67,15 +74,21 @@ def quote_from_form(form) -> tuple[dict, list[str]]:
 
     if not lines:
         errors.append("The quote is empty.")
-    if not TAG_PATTERN.match(tag):
-        errors.append("Tag must be lowercase letters, digits or underscores (e.g. basic, lyric).")
-    if tag == "date" and not DATE_PATTERN.match(date):
+    if not tags:
+        errors.append("Pick at least one tag.")
+    bad_tags = [tag for tag in tags if not TAG_PATTERN.match(tag)]
+    if bad_tags:
+        errors.append(f"Tags must be lowercase letters, digits or underscores (e.g. basic, lyric): "
+                      f"{', '.join(bad_tags)}.")
+    is_dated = "date" in tags
+    if is_dated and not DATE_PATTERN.match(date):
         errors.append('Date quotes need a pattern "D dd/mm/YYYY", e.g. "* 25/12/*" or "0 */*/*".')
-    if date and tag != "date":
+    if date and not is_dated:
         errors.append('A date pattern only works with the "date" tag.')
 
-    quote = {"lines": lines, "tag": tag}
-    if tag == "date":
+    # One tag stays a string, as in quotes.json; several make a list
+    quote = {"lines": lines, "tag": tags[0] if len(tags) == 1 else tags}
+    if is_dated:
         quote["date"] = date
     return quote, errors
 
@@ -99,5 +112,6 @@ def add_quote():
         form=request.form,
         added=request.args.get("added") == "1",
         tags=known_tags(),
+        selected_tags=tags_from_form(request.form),
         pending=list(reversed(load_inbox())),
     ), (400 if errors else 200)

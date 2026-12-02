@@ -7,21 +7,16 @@ def sort_quotes(path_in=Path("./quotes.json"), path_out=Path("./quotes_sorted.js
         tags = {}
         file = json.loads(file.read())
         for obj in file:
-            if obj["tag"] not in tags.keys():
-                tags[obj["tag"]] = []
-            if ("date" in obj) :
-                tags[obj["tag"]].append(
-                    {
-                        "lines": obj["lines"],
-                        "date": obj["date"]
-                    }
-                )
-            else:
-                tags[obj["tag"]].append(
-                    {
-                        "lines": obj["lines"]
-                    }
-                )
+            entry = {"lines": obj["lines"]}
+            if "date" in obj:
+                entry["date"] = obj["date"]
+            # "tag" is one tag (string) or several (list): file the quote under each of them.
+            # With several, keep them so the API can skip quotes with an avoided tag.
+            obj_tags = obj["tag"] if isinstance(obj["tag"], list) else [obj["tag"]]
+            if len(obj_tags) > 1:
+                entry["tag"] = obj_tags
+            for tag in obj_tags:
+                tags.setdefault(tag, []).append(entry)
 
 
 

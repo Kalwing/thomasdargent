@@ -58,42 +58,38 @@
 					+ Add a reply (dialogue)
 				</button>
 
-				<div class="flex flex-col gap-2">
+				<fieldset class="flex flex-col gap-2">
+					<legend class="mb-2">Tags <span class="text-sm text-gray-700">(one or more)</span></legend>
+					<div class="flex flex-wrap gap-2">
+						{% for tag in tags %}
+						<label
+							class="cursor-pointer border border-pacific-blue-600 px-2 py-1 text-sm text-pacific-blue-600 hover:bg-pacific-blue-100 has-[:checked]:bg-pacific-blue-600 has-[:checked]:text-gray-100 has-[:focus-visible]:outline has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-pacific-blue-900">
+							<input
+								type="checkbox"
+								name="tag"
+								value="{{ tag }}"
+								class="sr-only"
+								{% if tag in selected_tags %}checked{% endif %} />
+							{{ tag }}
+						</label>
+						{% endfor %}
+					</div>
 					<label class="flex flex-col gap-1">
-						Tag
+						New tags <span class="text-sm text-gray-700">(optional, comma or space separated)</span>
 						<input
-							id="tag"
-							name="tag"
+							name="new_tags"
 							type="text"
-							list="tags"
-							required
-							placeholder="pick one below or type a new one"
-							value="{{ form.get('tag', '') }}"
+							value="{{ form.get('new_tags', '') }}"
 							autocapitalize="off"
 							autocomplete="off"
 							class="bg-gray-100" />
 					</label>
-					<datalist id="tags">
-						{% for tag in tags %}
-						<option value="{{ tag }}"></option>
-						{% endfor %}
-					</datalist>
-					<div id="tag-chips" hidden class="flex flex-wrap gap-2">
-						{% for tag in tags %}
-						<button
-							type="button"
-							data-tag="{{ tag }}"
-							class="tag-chip border border-pacific-blue-600 px-2 py-1 text-sm text-pacific-blue-600 hover:bg-pacific-blue-100 aria-pressed:bg-pacific-blue-600 aria-pressed:text-gray-100">
-							{{ tag }}
-						</button>
-						{% endfor %}
-					</div>
-				</div>
+				</fieldset>
 
 				<label class="flex flex-col gap-1">
 					Date pattern
 					<span class="text-sm text-gray-700"
-						>Only for the "date" tag. "weekday dd/mm/YYYY", * = any, monday = 0. E.g. "* 25/12/*",
+						>Only with the "date" tag. "weekday dd/mm/YYYY", * = any, monday = 0. E.g. "* 25/12/*",
 						"0 */*/*"</span
 					>
 					<input
@@ -118,7 +114,7 @@
 					{% for quote in pending %}
 					<li class="bg-gray-200 p-3">
 						<span class="text-sm text-gray-700"
-							>{{ quote.tag }}{% if quote.date %} · {{ quote.date }}{% endif %}</span
+							>{{ quote.tag if quote.tag is string else quote.tag|join(', ') }}{% if quote.date %} · {{ quote.date }}{% endif %}</span
 						>
 						{% for line in quote.lines %}
 						<p class="whitespace-pre-line">{{ line.quote.replace('\\n', '\n') }}{% if line.author %} — {{ line.author }}{% endif %}</p>
@@ -139,22 +135,6 @@
 				lines.appendChild(copy);
 				copy.querySelector('textarea').focus();
 			});
-
-			const tagInput = document.getElementById('tag');
-			const chips = document.querySelectorAll('.tag-chip');
-			const syncChips = () =>
-				chips.forEach((chip) =>
-					chip.setAttribute('aria-pressed', chip.dataset.tag === tagInput.value.trim().toLowerCase()),
-				);
-			chips.forEach((chip) =>
-				chip.addEventListener('click', () => {
-					tagInput.value = chip.dataset.tag;
-					syncChips();
-				}),
-			);
-			tagInput.addEventListener('input', syncChips);
-			document.getElementById('tag-chips').hidden = false;
-			syncChips();
 		</script>
 	</body>
 </html>

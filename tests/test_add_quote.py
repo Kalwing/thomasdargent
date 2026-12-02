@@ -1,4 +1,5 @@
 import json
+import re
 import pytest
 from flask_app.app import create_app
 from flask_app import quote_store
@@ -89,8 +90,34 @@ def test_tags_suggested_most_used_first(client):
     assert tags[0] == "mass_effect"
     assert "" not in tags
     response = client.get('/quotes/add')
-    assert b'data-tag="lyric"' in response.data
-    assert b'value="basic"' in response.data  # datalist option
+    assert re.search(rb'name="tag"\s+value="lyric"', response.data)  # checkbox
+
+
+def test_add_quote_with_several_tags(client, inbox):
+    response = client.post('/quotes/add', data={
+        'quote': ['x'], 'author': [''], 'tag': ['movie', 'meme'], 'new_tags': 'Brand_New, meme  other',
+    })
+    assert response.status_code == 303
+    assert json.loads(inbox.read_text())[0]["tag"] == ["movie", "meme", "brand_new", "other"]
+
+
+@pytest.mark.parametrize("data, error", [
+    ({'quote': ['x'], 'author': ['']}, b'at least one tag'),
+    ({'quote': ['x'], 'author': [''], 'tag': ['movie'], 'new_tags': 'ok, bad-tag'}, b'bad-tag'),
+])
+def test_invalid_tags(client, inbox, data, error):
+    response = client.post('/quotes/add', data=data)
+    assert response.status_code == 400
+    assert error in response.data
+    assert not inbox.exists()
+
+
+def test_tags_kept_when_form_redisplayed(client, inbox):
+    response = client.post('/quotes/add', data={'quote': [' '], 'author': [''], 'tag': ['movie'], 'new_tags': 'fresh'})
+    assert response.status_code == 400
+    assert re.search(rb'value="movie"\s+class="sr-only"\s+checked', response.data)
+    assert not re.search(rb'value="lyric"\s+class="sr-only"\s+checked', response.data)
+    assert b'value="fresh"' in response.data
 
 
 def test_date_quote(client, inbox):
@@ -99,6 +126,14 @@ def test_date_quote(client, inbox):
     })
     assert response.status_code == 303
     assert json.loads(inbox.read_text())[0]["date"] == "* 25/12/*"
+
+
+def test_dated_quote_with_other_tag(client, inbox):
+    response = client.post('/quotes/add', data={
+        'quote': ['Merry'], 'author': [''], 'tag': ['date', 'movie'], 'date': '* 25/12/*',
+    })
+    assert response.status_code == 303
+    assert json.loads(inbox.read_text())[0]["tag"] == ["date", "movie"]
 
 
 def test_cross_site_post_refused(client, inbox):
@@ -115,9 +150,52 @@ def test_inbox_quotes_are_served(client, inbox):
     assert response.json == {"lines": [{"author": "", "quote": "inbox only"}]}
 
     with client.application.app_context():
-        seen = {pick_quote(to_avoid=["basic", "political", "mass_effect", "lyric", "meme", "movie"])["tag"]
-                for _ in range(300)}
+        avoid = ["basic", "political", "mass_effect", "lyric", "meme", "movie"]
+        seen = {tag for _ in range(300) for tag in quote_store.quote_tags(pick_quote(to_avoid=avoid))}
     assert "brand_new_tag" in seen
+
+
+def test_multi_tag_quotes_are_served_under_each_tag(client, inbox):
+    quote = {"lines": [{"author": "", "quote": "twice"}], "tag": ["tag_one", "tag_two"]}
+    quote_store.add_to_inbox(quote)
+    for tag in quote["tag"]:
+        assert client.get(f'/get_quote/{tag}').json == {"lines": quote["lines"]}
+    response = client.get('/quotes/add')
+    assert b'tag_one, tag_two' in response.data  # pending list
+    assert b'value="tag_two"' in response.data  # known tags
+
+
+def test_avoided_tag_skipped_within_a_tag(client, inbox):
+    quote_store.add_to_inbox({"lines": [{"author": "", "quote": "hidden"}], "tag": ["only_here", "political"]})
+    quote_store.add_to_inbox({"lines": [{"author": "", "quote": "shown"}], "tag": "only_here"})
+    with client.application.app_context():
+        picked = {pick_quote(tag="only_here", to_avoid=["political"])["lines"][0]["quote"] for _ in range(50)}
+    assert picked == {"shown"}
+    assert client.get('/get_quote/only_here?avoid=political').json == {"lines": [{"author": "", "quote": "shown"}]}
+
+
+def test_dated_quote_hidden_from_its_other_tags(client, inbox):
+    dated = {"lines": [{"author": "", "quote": "dated"}], "tag": ["date", "only_dated"], "date": "* 31/02/*"}
+    quote_store.add_to_inbox(dated)
+    with client.application.app_context():
+        picked = {pick_quote(tag="only_dated")["lines"][0]["quote"] for _ in range(50)}
+        assert "dated" not in picked
+        avoid = ["basic", "political", "mass_effect", "lyric", "meme", "movie"]
+        assert all(pick_quote(to_avoid=avoid)["lines"][0]["quote"] != "dated" for _ in range(300))
+
+
+def test_sort_script_files_quote_under_each_tag(tmp_path):
+    from public.data.script_sort_quote import sort_quotes
+    src, out = tmp_path / "q.json", tmp_path / "s.json"
+    src.write_text(json.dumps([
+        {"lines": [1], "tag": "a"},
+        {"lines": [2], "tag": ["a", "b"], "date": "* */*/*"},
+    ]))
+    sort_quotes(src, out)
+    assert json.loads(out.read_text()) == {
+        "a": [{"lines": [1]}, {"lines": [2], "date": "* */*/*", "tag": ["a", "b"]}],
+        "b": [{"lines": [2], "date": "* */*/*", "tag": ["a", "b"]}],
+    }
 
 
 def test_merge_and_prune(tmp_path):

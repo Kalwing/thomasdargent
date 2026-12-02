@@ -3,7 +3,7 @@ import datetime
 import json
 import random
 from pathlib import Path
-from .quote_store import load_inbox
+from .quote_store import load_inbox, quote_tags
 
 bp = Blueprint("api", __name__)
 
@@ -57,19 +57,19 @@ def pick_quote(date: datetime.date=None, tag: str=None, to_avoid: list[str]=[], 
                 with open(path, 'r') as file:
                     quotes = json.loads(file.read())
                 for quote in load_inbox():
-                    entry = {k: v for k, v in quote.items() if k != "tag"}
-                    quotes.setdefault(quote["tag"], []).append(entry)
+                    for quote_tag in quote_tags(quote):
+                        quotes.setdefault(quote_tag, []).append(quote)
 
+                # Quotes with several tags keep them in the sorted file: skip those with an avoided tag
+                candidates = [quote for quote in quotes[tag] if not set(to_avoid).intersection(quote_tags(quote))]
                 if test_date:
                     tested_date = date if date is not None else datetime.date.today()
-                    potential_quotes = []
-                    for quote in quotes[tag]:
-                        if date_match(tested_date, quote["date"]):
-                            potential_quotes.append(quote)
-                    if potential_quotes:
-                        return random.choice(potential_quotes)
-                elif not test_date:
-                    return random.choice(quotes[tag])
+                    candidates = [quote for quote in candidates if date_match(tested_date, quote["date"])]
+                else:
+                    # A quote tagged both "date" and `tag` only shows up at its date
+                    candidates = [quote for quote in candidates if "date" not in quote]
+                if candidates:
+                    return {k: v for k, v in random.choice(candidates).items() if k != "tag"}
                 # Nothing was selected, return an unsorted quote
             except KeyError as e:  # tag incorrect
                 return None
@@ -78,7 +78,8 @@ def pick_quote(date: datetime.date=None, tag: str=None, to_avoid: list[str]=[], 
         quote_array = json.loads(file.read()) + load_inbox()
         r = random.choice(quote_array)
         # dated quote should only appear at the defined date
-        while r["tag"] in ("date", *to_avoid):
+        excluded = {"date", *to_avoid}
+        while excluded.intersection(quote_tags(r)):
             # Do not pop the quote that failed, as pop is O(N),
             # and the list of quote is quite big, the odds are that it would be
             # more costly.
