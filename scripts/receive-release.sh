@@ -8,6 +8,7 @@
 #                     from the inbox the quotes now live (CI committed them to git just before)
 #   rollback [name]   switch back to the previous release (or to <name>)
 #   list              list the releases, the live one marked with *
+#   setup             move the site to the layout below (done by the first release too; idempotent)
 #
 # Layout, under $ROOT:
 #   releases/<name>/{dist,flask_app}   one folder per release, the last $KEEP are kept
@@ -47,9 +48,30 @@ cleanup() {
     done
 }
 
+# One-time switch to the layout above. The site in place, if any, becomes the release "initial":
+# it stays live, through the new symlinks. Safe to run again: it only does what is missing.
+setup() {
+    local d
+    mkdir -p "$RELEASES"
+    if [[ ! -L $ROOT/current && ( -e $ROOT/dist || -e $ROOT/flask_app ) ]]; then
+        for d in dist flask_app; do
+            [[ -d $ROOT/$d && ! -L $ROOT/$d ]] || die "$ROOT/$d: expected a folder (site not deployed the old way?)"
+        done
+        mkdir "$RELEASES/initial"
+        mv "$ROOT/dist" "$ROOT/flask_app" "$RELEASES/initial/"
+        ln -s releases/initial "$ROOT/current"
+        echo initial >> "$ROOT/.deploys"
+        echo "Existing site moved to releases/initial"
+    fi
+    for d in dist flask_app; do
+        [[ -L $ROOT/$d ]] || ln -s "current/$d" "$ROOT/$d"
+    done
+}
+
 release() {
     local name=$1 dir incoming
     valid_name "$name"
+    setup
     dir=$RELEASES/$name
     incoming=$(mktemp -d "$RELEASES/.incoming.XXXXXX")
     trap "rm -rf '$incoming'" EXIT  # expanded now: $incoming is local
@@ -102,6 +124,7 @@ case "${1:-}" in
     inbox)    if [[ -f $INBOX ]]; then cat "$INBOX"; else echo "[]"; fi ;;
     release)  [[ $# -eq 2 ]] || die "usage: release <name>"; lock; release "$2" ;;
     rollback) [[ $# -le 2 ]] || die "usage: rollback [name]"; lock; rollback "${2:-}" ;;
+    setup)    lock; setup; echo "Ready, live: $(readlink "$ROOT/current" || echo none yet)" ;;
     list)     current=$(live); ls -1t "$RELEASES" | sed "s/^$current\$/* &/" ;;
-    *)        die "usage: inbox | release <name> | rollback [name] | list" ;;
+    *)        die "usage: inbox | release <name> | rollback [name] | list | setup" ;;
 esac

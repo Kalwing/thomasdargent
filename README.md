@@ -80,14 +80,14 @@ To roll back by hand (the server runs one release or rollback at a time):
 
 ### One-time setup
 
-On the server, in `/var/www/thomasdargent` (the site is down for the second or two of the `mv`):
+Install the receiver on the server (again each time `scripts/receive-release.sh` changes, CI cannot update it):
 
 ```sh
-mkdir -p ~/bin && cp receive-release.sh ~/bin/receive-release && chmod +x ~/bin/receive-release  # after scp scripts/receive-release.sh
-mkdir -p releases/initial && mv dist flask_app releases/initial/ \
-  && ln -s releases/initial current && ln -s current/dist dist && ln -s current/flask_app flask_app
-echo initial > .deploys
+scp scripts/receive-release.sh kalwing:receive-release.sh
+ssh kalwing 'mkdir -p ~/bin && mv ~/receive-release.sh ~/bin/receive-release && chmod +x ~/bin/receive-release'
 ```
+
+The first CI deploy moves the site in place to `releases/initial` and switches to the new layout (`receive-release setup`, which can also be run by hand first: `ssh kalwing bin/receive-release setup`).
 
 Caddy and the Flask service keep using `dist/` and `flask_app/`, now symlinks to the live release. The inbox stays at `quotes_inbox.json`, shared by all releases. Safest is to also set `Environment=QUOTES_INBOX=/var/www/thomasdargent/quotes_inbox.json` in the service unit.
 
