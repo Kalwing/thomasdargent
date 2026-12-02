@@ -1902,9 +1902,6 @@ input:where([type='file']):focus {
 .h-\[48rem\] {
   height: 48rem;
 }
-.h-\[70vh\] {
-  height: 70vh;
-}
 .h-full {
   height: 100%;
 }

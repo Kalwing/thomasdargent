@@ -20,3 +20,6 @@ tests/*.log
 htmlcov/
 .coverage
 quotes_inbox.json
+.venv/
+deploy_key
+deploy_key.pub

@@ -15,7 +15,9 @@ import sys
 import tempfile
 from pathlib import Path
 
-DEFAULT_INBOX = Path(__file__).resolve().parent.parent / "quotes_inbox.json"
+# Not resolve(): on the server flask_app/ is a symlink into releases/<name>/, and the inbox
+# must stay next to the symlink, shared by all releases (scripts/receive-release.sh).
+DEFAULT_INBOX = Path(os.path.abspath(__file__)).parent.parent / "quotes_inbox.json"
 
 
 def inbox_path() -> Path:

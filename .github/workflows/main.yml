@@ -6,6 +6,7 @@ on:
   pull_request:
     branches:
       - main
+  workflow_dispatch: # "Run workflow" button: test and deploy main by hand
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -58,3 +59,66 @@ jobs:
           (kill $SERVER_PID 2>/dev/null || echo "Server process already exited")
           # Exit with the final exit code
           exit ${EXIT_CODE:-0}
+
+  deploy:
+    needs: test
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    environment: production # holds the secrets below; can require a manual approval
+    concurrency:
+      group: production
+      cancel-in-progress: false
+    permissions:
+      contents: write # to commit the quotes added on the site
+    env:
+      SITE_URL: ${{ vars.SITE_URL }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up SSH
+        env:
+          DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          DEPLOY_KNOWN_HOSTS: ${{ secrets.DEPLOY_KNOWN_HOSTS }}
+          DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
+          DEPLOY_USER: ${{ secrets.DEPLOY_USER }}
+        run: |
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          printf '%s\n' "$DEPLOY_SSH_KEY" > ~/.ssh/deploy && chmod 600 ~/.ssh/deploy
+          printf '%s\n' "$DEPLOY_KNOWN_HOSTS" > ~/.ssh/known_hosts
+          printf 'Host prod\n  HostName %s\n  User %s\n  IdentityFile ~/.ssh/deploy\n  IdentitiesOnly yes\n' \
+            "$DEPLOY_HOST" "$DEPLOY_USER" > ~/.ssh/config
+      # Quotes added on the site go in git before the deploy, and the server only drops them from
+      # its inbox once they are live: a quote is always in the inbox, in git, or both.
+      - name: Commit the quotes added on the site
+        run: |
+          ssh prod inbox > "$RUNNER_TEMP/inbox.json"
+          python3 -m flask_app.quote_store merge "$RUNNER_TEMP/inbox.json" public/data/quotes.json
+          if ! git diff --quiet public/data/quotes.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Add quotes from the site" public/data/quotes.json
+            # Fails if main moved since this run started: the run of the newer commit will do it.
+            git push origin HEAD:main
+          fi
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Build
+        run: |
+          npm install
+          npm run buildBundle
+      - name: Ship
+        id: ship
+        run: |
+          release=$(git rev-parse --short=12 HEAD)
+          tar --exclude=__pycache__ -czf "$RUNNER_TEMP/release.tar.gz" dist flask_app
+          ssh prod release "$release" < "$RUNNER_TEMP/release.tar.gz"
+      - name: Check the site
+        run: |
+          for path in / /api/get_quote /api/wisdom; do
+            curl -fsS --retry 6 --retry-delay 5 --retry-all-errors -o /dev/null "$SITE_URL$path" \
+              || { echo "::error::$SITE_URL$path is down"; exit 1; }
+          done
+      - name: Roll back
+        if: failure() && steps.ship.outcome == 'success'
+        run: ssh prod rollback
