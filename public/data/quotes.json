@@ -4831,5 +4831,32 @@
 		],
 		"tag": ["date", "mass_effect"],
 		"date": "* 07/11/*"
+	},
+	{
+		"lines": [
+			{
+				"author": "Eleanor Roosevelt",
+				"quote": "No one can make you feel inferior without your consent."
+			}
+		],
+		"tag": "basic"
+	},
+	{
+		"lines": [
+			{
+				"author": "Andy Jankowiak",
+				"quote": "I’m just gonna put my foot on the floor and I’m not lifting till I see god or the finish line."
+			}
+		],
+		"tag": "basic"
+	},
+	{
+		"lines": [
+			{
+				"author": "horsface",
+				"quote": "They’re putting chemicals in your computer to make the code nonbinary"
+			}
+		],
+		"tag": "dev"
 	}
 ]
