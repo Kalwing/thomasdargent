@@ -1,10 +1,14 @@
 import json
 import re
+import shutil
+import subprocess
+from pathlib import Path
+import jinja2
 import pytest
 from flask_app.app import create_app
 from flask_app import quote_store
 from flask_app.routes_api import pick_quote
-from flask_app.routes_admin import smart_quotes, known_tags
+from flask_app.routes_admin import smart_quotes, all_quotes, tag_counts
 
 
 @pytest.fixture
@@ -86,7 +90,7 @@ def test_saved_quote_is_typeset(client, inbox):
 
 def test_tags_suggested_most_used_first(client):
     with client.application.app_context():
-        tags = known_tags()
+        tags = [tag for tag, _ in tag_counts(all_quotes())]
     assert tags[0] == "mass_effect"
     assert "" not in tags
     response = client.get('/quotes/add')
@@ -216,3 +220,73 @@ def test_merge_and_prune(tmp_path):
     assert quote_store.prune(inbox, quotes) == 2
     assert json.loads(inbox.read_text()) == []
     assert quote_store.prune(tmp_path / "missing.json", quotes) == 0
+
+
+def test_browse_lists_all_quotes_newest_first(client, inbox):
+    quote_store.add_to_inbox({"lines": [{"author": "", "quote": "fresh\\none"}], "tag": ["nsfw", "brand_new"]})
+    with client.application.app_context():
+        quotes = all_quotes()
+    assert quotes[0] == {"lines": [{"author": "", "quote": "fresh\\none"}],
+                         "tags": ["nsfw", "brand_new"], "date": None, "pending": True}
+    assert not quotes[1]["pending"]
+
+    html = client.get('/quotes/add?view=list').data.decode()
+    assert f'Browse ({len(quotes)})' in html
+    assert html.count('<li data-tags=') == len(quotes)
+    assert 'data-tags="nsfw brand_new"' in html
+    assert 'not yet in git' in html
+    assert 'fresh<br/> one' in html
+    assert '<textarea' not in html
+
+
+def test_browse_lists_pulled_inbox_quote_once(client, inbox):
+    with open("public/data/quotes.json", encoding="utf-8") as file:
+        existing = json.load(file)
+    quote_store.add_to_inbox(existing[0])
+    with client.application.app_context():
+        quotes = all_quotes()
+    assert len(quotes) == len(existing)
+    assert not any(q["pending"] for q in quotes)
+
+
+def test_browse_hides_empty_author(client, inbox):
+    quote_store.add_to_inbox({"lines": [{"author": "", "quote": "anonymous"}], "tag": "basic"})
+    html = client.get('/quotes/add?view=list').data.decode()
+    card = html.split('<li data-tags=')[1].split('</li>')[0]
+    assert 'anonymous' in card and '\u2014' not in card
+
+
+def test_add_tab_links_to_browse_without_listing(client):
+    html = client.get('/quotes/add').data.decode()
+    assert 'href="?view=list"' in html
+    assert '<li data-tags=' not in html
+
+
+@pytest.mark.skipif(not (shutil.which("npx") and Path("node_modules/.bin/parcel").exists()), reason="needs parcel")
+def test_built_templates_work(client, tmp_path):
+    """Parcel's HTML minifier can mangle Jinja tags written between attributes."""
+    subprocess.run(["npx", "parcel", "build", "--target", "backend", "--no-source-maps",
+                    "--dist-dir", str(tmp_path / "dist"), "--cache-dir", str(tmp_path / "cache")],
+                   check=True, capture_output=True)
+    templates = list((tmp_path / "dist").rglob("*.html"))
+    assert templates
+    for template in templates:
+        jinja2.Environment().parse(template.read_text(encoding="utf-8"))
+
+    client.application.jinja_loader = jinja2.FileSystemLoader(tmp_path / "dist/backend")
+    html = client.get('/quotes/add?view=list').data.decode()
+    assert 'data-tags=' in html and 'id=search' in html  # minifier drops attribute quotes
+
+
+def test_wisdom_hides_nsfw_not_political(client, tmp_path):
+    (tmp_path / "data").mkdir()
+    (tmp_path / "data/quotes.json").write_text(json.dumps([
+        {"lines": [{"author": "", "quote": "hidden"}], "tag": "nsfw"},
+        {"lines": [{"author": "", "quote": "shown"}], "tag": "political"},
+    ]))
+    client.application.static_folder = str(tmp_path)
+    page = client.get('/wisdom').data.decode()
+    button_url = re.search(r'hx-get="([^"]+)"', page).group(1)
+    for _ in range(30):
+        assert 'hidden</' not in client.get('/wisdom').data.decode().replace('<br />', '')
+        assert client.get(button_url).json["lines"][0]["quote"] == "shown"

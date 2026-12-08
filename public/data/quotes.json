@@ -42,7 +42,7 @@
 				"quote": "The bigger you get, the more cowardly you become; the more money you receive, the more self satisfied you are"
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "nsfw"]
 	},
 	{
 		"lines": [
@@ -51,7 +51,7 @@
 				"quote": "Always bear in mind that the people are not fighting for ideas, for the things in anyone's head. They are fighting to win material benefits, to live better and in peace, to see their lives go forward, to guarantee the future of their childrens"
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "nsfw"]
 	},
 	{
 		"lines": [
@@ -60,7 +60,7 @@
 				"quote": "Nous devons arrêter de croire que le sexisme est un problème de femmes; les hommes en sont les principaux auteurs, ils ont donc collectivement la responsabilité d'y mettre fin."
 			}
 		],
-		"tag": ["political", "feminism"]
+		"tag": ["political", "nsfw", "feminism"]
 	},
 	{
 		"lines": [
@@ -69,7 +69,7 @@
 				"quote": "Chaque année 94000 femmes sont victimes de viols, 98% des auteurs sont des hommes."
 			}
 		],
-		"tag": ["political", "feminism"]
+		"tag": ["political", "nsfw", "feminism"]
 	},
 	{
 		"lines": [
@@ -78,7 +78,7 @@
 				"quote": "EN FRANCE UNE FEMME MEURT TOUT LES TROIS JOURS SOUS LES COUPS DE SON CONJOINT"
 			}
 		],
-		"tag": ["political", "feminism"]
+		"tag": ["political", "nsfw", "feminism"]
 	},
 	{
 		"lines": [
@@ -87,7 +87,7 @@
 				"quote": "J'ai eu beaucoup de mal à écrire ce chapitre parce que la seule chose que j'avais envie d'écrire aux hommes tenait en quelques mots : Fermez la, Écoutez nous, Arrêtez d'être lâche face au sexisme, Arrêtez d'agresser sexuellement."
 			}
 		],
-		"tag": ["political", "feminism"]
+		"tag": ["political", "nsfw", "feminism"]
 	},
 	{
 		"lines": [
@@ -534,15 +534,6 @@
 			{
 				"author": "Jack",
 				"quote": "Dead is dead. There’s no such things as a good way to go."
-			}
-		],
-		"tag": "mass_effect"
-	},
-	{
-		"lines": [
-			{
-				"author": "Jack",
-				"quote": "I don’t care. I’m out to survive it, then cut loose"
 			}
 		],
 		"tag": "mass_effect"
@@ -1423,7 +1414,7 @@
 				"quote": "The assumption that what currently exists must necessarily exist is the acid that corrodes all visionary thinking."
 			}
 		],
-		"tag": ["political", "anarchism"]
+		"tag": ["political", "nsfw", "anarchism"]
 	},
 	{
 		"lines": [
@@ -1441,7 +1432,7 @@
 				"quote": "There are no hierarchies in nature other than those imposed by hierarchical modes of human thought, but rather differences merely in function between and within living things."
 			}
 		],
-		"tag": ["political", "anarchism"]
+		"tag": ["political", "nsfw", "anarchism"]
 	},
 	{
 		"lines": [
@@ -1450,7 +1441,7 @@
 				"quote": "What compels me to fight this society is, of course, outrage over injustice, a love of freedom, and a feeling of responsibility for perpetuating and enlarging the human spirit — its beauty, creativity, and latent capacity to improve the world."
 			}
 		],
-		"tag": ["political", "anarchism"]
+		"tag": ["political", "nsfw", "anarchism"]
 	},
 	{
 		"lines": [
@@ -1459,7 +1450,7 @@
 				"quote": "I do not care to come to terms with an irrational society that corrodes all that is valuable in humanity, that eats away at all that is beautiful and noble in the human experience."
 			}
 		],
-		"tag": ["political", "anarchism"]
+		"tag": ["political", "nsfw", "anarchism"]
 	},
 	{
 		"lines": [
@@ -1486,7 +1477,7 @@
 				"quote": "We must consciously create our own world, not according to mindless customs and destructive prejudices, but according to the canons of reason, reflection, and discourse that uniquely belong to our own species."
 			}
 		],
-		"tag": ["political", "anarchism"]
+		"tag": ["political", "nsfw", "anarchism"]
 	},
 	{
 		"lines": [
@@ -1495,7 +1486,7 @@
 				"quote": "There can be no separation of the revolutionary process from the revolutionary goal. A society based on self-administration must be achieved by means of self-administration."
 			}
 		],
-		"tag": ["political", "anarchism"]
+		"tag": ["political", "nsfw", "anarchism"]
 	},
 	{
 		"lines": [
@@ -1504,7 +1495,7 @@
 				"quote": "An anarchist society, far from being a remote ideal, has become a precondition for the practice of ecological principles."
 			}
 		],
-		"tag": ["political", "anarchism"]
+		"tag": ["political", "nsfw", "anarchism"]
 	},
 	{
 		"lines": [
@@ -1513,7 +1504,7 @@
 				"quote": "We are confronted with the need not simply to improve society or alter it; we are confronted with the need to remake it."
 			}
 		],
-		"tag": ["political", "anarchism"]
+		"tag": ["political", "nsfw", "anarchism"]
 	},
 	{
 		"lines": [
@@ -1522,7 +1513,7 @@
 				"quote": "The great project of our time must be to open the other eye: to see all-sidedly and wholly, to heal and transcend the cleavage between humanity and nature."
 			}
 		],
-		"tag": ["political", "anarchism"]
+		"tag": ["political", "nsfw", "anarchism"]
 	},
 	{
 		"lines": [
@@ -1711,7 +1702,7 @@
 				"quote": "The most revolutionnary thing one can do is always to proclaim loudly what is happening."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "nsfw"]
 	},
 	{
 		"lines": [
@@ -1845,7 +1836,7 @@
 				"quote": "It is time for ‘nature’ to be brought down to earth, to become the very stuff of our lives: the crowded street in our neighborhood, the water with which we wash our clothes, both sky scraper and smoke-stack, as well as the plants, animals, and  other creatures with whome we share the planet."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "nsfw"]
 	},
 	{
 		"lines": [
@@ -1854,7 +1845,7 @@
 				"quote": "Ecology must become the desire to infuse the objects, relationships, and practices of everyday life with the same quality of integrity, beauty, and meaning that people [...] commonly reserve for ‘nature’."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "nsfw"]
 	},
 	{
 		"lines": [
@@ -1908,7 +1899,7 @@
 				"quote": "Pas de fachos dans nos quartiers, Pas de quartiers pour les fachos"
 			}
 		],
-		"tag": ["political", "antifascism"]
+		"tag": ["political", "nsfw", "antifascism"]
 	},
 	{
 		"lines": [
@@ -1917,7 +1908,7 @@
 				"quote": "Pétain revient, t'as oublié tes chiens !"
 			}
 		],
-		"tag": ["political", "antifascism"]
+		"tag": ["political", "nsfw", "antifascism"]
 	},
 	{
 		"lines": [
@@ -1926,7 +1917,7 @@
 				"quote": "Siamo tutti antifascisti !"
 			}
 		],
-		"tag": ["political", "antifascism"]
+		"tag": ["political", "nsfw", "antifascism"]
 	},
 	{
 		"lines": [
@@ -1935,7 +1926,7 @@
 				"quote": "Pas d'répit pour les racistes, action, action antifasciste !"
 			}
 		],
-		"tag": ["political", "antifascism"]
+		"tag": ["political", "nsfw", "antifascism"]
 	},
 	{
 		"lines": [
@@ -1944,7 +1935,7 @@
 				"quote": " Ami si tu tombes, mille amis sortent de l'ombre"
 			}
 		],
-		"tag": ["political", "antifascism"]
+		"tag": ["political", "nsfw", "antifascism"]
 	},
 	{
 		"lines": [
@@ -1989,7 +1980,7 @@
 				"quote": "Ainsi commence le fascisme. Il ne dit jamais son nom, il rampe, il flotte, quand il montre le bout de son nez, on dit : C'est lui ? Vous croyez ? Il ne faut rien exagérer ! Et puis un jour on le prend dans la gueule et il est trop tard pour l'expulser."
 			}
 		],
-		"tag": ["political", "antifascism"]
+		"tag": ["political", "nsfw", "antifascism"]
 	},
 	{
 		"lines": [
@@ -1998,7 +1989,7 @@
 				"quote": "Le fascisme n'est pas le contraire de la démocratie, mais son évolution par temps de crise."
 			}
 		],
-		"tag": ["political", "antifascism"]
+		"tag": ["political", "nsfw", "antifascism"]
 	},
 	{
 		"lines": [
@@ -2007,7 +1998,7 @@
 				"quote": "J'ai vu les démocraties intervenir contre à peu près tout, sauf contre le fascisme."
 			}
 		],
-		"tag": ["political", "antifascism"]
+		"tag": ["political", "nsfw", "antifascism"]
 	},
 	{
 		"lines": [
@@ -2016,7 +2007,7 @@
 				"quote": "Nietzsche avait bien perçu comment la civilisation allait aboutir au dernier homme, une créature apathique sans passion."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "nsfw"]
 	},
 	{
 		"lines": [
@@ -2025,7 +2016,7 @@
 				"quote": "Le seul moyen de vaincre l'intégrisme est de le priver du terreau sur lequel il se développe."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "nsfw"]
 	},
 	{
 		"lines": [
@@ -2034,7 +2025,7 @@
 				"quote": "Could you look an animal in the eyes and say to it: ‘My appetite is more important than your suffering’?"
 			}
 		],
-		"tag": ["political", "vegan"]
+		"tag": ["political", "nsfw", "vegan"]
 	},
 	{
 		"lines": [
@@ -2052,7 +2043,7 @@
 				"quote": "Now I can look at you in peace; I don’t eat you anymore."
 			}
 		],
-		"tag": ["political", "vegan"]
+		"tag": ["political", "nsfw", "vegan"]
 	},
 	{
 		"lines": [
@@ -2061,7 +2052,7 @@
 				"quote": "Being vegan helped me realise I can say and do what I believe is right. That’s powerful."
 			}
 		],
-		"tag": ["political", "vegan"]
+		"tag": ["political", "nsfw", "vegan"]
 	},
 	{
 		"lines": [
@@ -2070,7 +2061,7 @@
 				"quote": "The worst sin towards our fellow creatures is not to hate them but to be indifferent to them: that’s the essence of humanity."
 			}
 		],
-		"tag": ["political", "vegan"]
+		"tag": ["political", "nsfw", "vegan"]
 	},
 	{
 		"lines": [
@@ -2079,7 +2070,7 @@
 				"quote": "To you, it is just a meal. To them, it is existence itself."
 			}
 		],
-		"tag": ["political", "vegan"]
+		"tag": ["political", "nsfw", "vegan"]
 	},
 	{
 		"lines": [
@@ -2088,7 +2079,7 @@
 				"quote": "If vegans went vegan to feel superior and special, we wouldn’t encourage everyone else to do it. Which is it? Are we preaching and pressuring or doing it for our own egos?"
 			}
 		],
-		"tag": ["political", "vegan"]
+		"tag": ["political", "nsfw", "vegan"]
 	},
 	{
 		"lines": [
@@ -2097,7 +2088,7 @@
 				"quote": "Three times a day I remind myself that I value life and do not want to cause pain or to kill other living beings. That is why I eat the way I do."
 			}
 		],
-		"tag": ["political", "vegan"]
+		"tag": ["political", "nsfw", "vegan"]
 	},
 	{
 		"lines": [
@@ -2106,7 +2097,7 @@
 				"quote": "Veganism is not “a sacrifice.” It is a joy."
 			}
 		],
-		"tag": ["political", "vegan"]
+		"tag": ["political", "nsfw", "vegan"]
 	},
 	{
 		"lines": [
@@ -2115,7 +2106,7 @@
 				"quote": "If you think eating meat is just a personal choice, you’re forgetting someone."
 			}
 		],
-		"tag": ["political", "vegan"]
+		"tag": ["political", "nsfw", "vegan"]
 	},
 	{
 		"lines": [
@@ -2142,7 +2133,7 @@
 				"quote": "Animals are not voiceless, you are not listening."
 			}
 		],
-		"tag": ["political", "vegan"]
+		"tag": ["political", "nsfw", "vegan"]
 	},
 	{
 		"lines": [
@@ -2151,7 +2142,7 @@
 				"quote": "Anything you can do, I can do vegan."
 			}
 		],
-		"tag": ["political", "vegan"]
+		"tag": ["political", "nsfw", "vegan"]
 	},
 	{
 		"lines": [
@@ -2160,7 +2151,7 @@
 				"quote": "We’ll stop using straws to save fish, but won’t stop eating fish to save fish."
 			}
 		],
-		"tag": ["political", "vegan"]
+		"tag": ["political", "nsfw", "vegan"]
 	},
 	{
 		"lines": [
@@ -2169,7 +2160,7 @@
 				"quote": "Happiness is finding out there are vegan options."
 			}
 		],
-		"tag": ["political", "vegan"]
+		"tag": ["political", "nsfw", "vegan"]
 	},
 	{
 		"lines": [
@@ -2187,7 +2178,7 @@
 				"quote": "Veganism is a stepping stone: although it’s the single simplest thing that we can do to have the largest positive impact, it’s by no means the only thing that we can do."
 			}
 		],
-		"tag": ["political", "vegan"]
+		"tag": ["political", "nsfw", "vegan"]
 	},
 	{
 		"lines": [
@@ -2196,7 +2187,7 @@
 				"quote": "We are, quite literally, gambling with the future of our planet – for the sake of hamburgers."
 			}
 		],
-		"tag": ["political", "vegan"]
+		"tag": ["political", "nsfw", "vegan"]
 	},
 	{
 		"lines": [
@@ -2205,7 +2196,7 @@
 				"quote": "There is something about veganism that is not easy, but the difficulty is not inherent in veganism, but in our culture."
 			}
 		],
-		"tag": ["political", "vegan"]
+		"tag": ["political", "nsfw", "vegan"]
 	},
 	{
 		"lines": [
@@ -2214,7 +2205,7 @@
 				"quote": "When the people are being beaten with a stick, they are not much happier if it is called the People's Stick."
 			}
 		],
-		"tag": ["political", "anarchism"]
+		"tag": ["political", "nsfw", "anarchism"]
 	},
 	{
 		"lines": [
@@ -2223,7 +2214,7 @@
 				"quote": "If voting changed anything they would make it illegal."
 			}
 		],
-		"tag": ["political", "anarchism"]
+		"tag": ["political", "nsfw", "anarchism"]
 	},
 	{
 		"lines": [
@@ -2232,7 +2223,7 @@
 				"quote": "So I decided to become a midwife… I wanted to deliver a thousand babies. And as each one arrives, especially the little girls, I’ll be there first to whisper into her tender little ear: REBEL! REBEL!"
 			}
 		],
-		"tag": ["political", "anarchism"]
+		"tag": ["political", "nsfw", "anarchism"]
 	},
 	{
 		"lines": [
@@ -2250,7 +2241,7 @@
 				"quote": "If I can't dance, I don't want to be part of your revolution."
 			}
 		],
-		"tag": ["political", "anarchism"]
+		"tag": ["political", "nsfw", "anarchism"]
 	},
 	{
 		"lines": [
@@ -2259,7 +2250,7 @@
 				"quote": "With the abolition of private property, then, we shall have true, beautiful, healthy Individualism. Nobody will waste his life in accumulating things, and the symbols for things. One will live. To live is the rarest thing in the world. Most people exist, that is all."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "nsfw"]
 	},
 	{
 		"lines": [
@@ -2268,7 +2259,7 @@
 				"quote": "I want freedom, the right to self-expression, everybody's right to beautiful, radiant things."
 			}
 		],
-		"tag": ["political", "anarchism"]
+		"tag": ["political", "nsfw", "anarchism"]
 	},
 	{
 		"lines": [
@@ -2286,7 +2277,7 @@
 				"quote": "Upon the other hand, there are a great many people who, having no private property of their own, and being always on the brink of sheer starvation, are compelled to do the work of beasts of burden, to do work that is quite uncongenial to them, and to which they are forced by the peremptory, unreasonable, degrading Tyranny of want."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "nsfw"]
 	},
 	{
 		"lines": [
@@ -2295,7 +2286,7 @@
 				"quote": "The struggle may be a moral one, or it may be a physical one, or it may be both. But it must be a struggle. Power concedes nothing without a demand. It never did and it never will."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "nsfw"]
 	},
 	{
 		"lines": [
@@ -2304,7 +2295,7 @@
 				"quote": "Let the ruling classes tremble at a Communistic revolution. The proletarians have nothing to lose but their chains. They have a world to win. Working Men of All Countries, Unite!"
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "nsfw"]
 	},
 	{
 		"lines": [
@@ -2313,7 +2304,7 @@
 				"quote": "Quotations are useful in periods of ignorance or obscurantist beliefs."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "nsfw"]
 	},
 	{
 		"lines": [
@@ -2322,7 +2313,7 @@
 				"quote": "I die as I have lived. An anarchist. Owing allegiance to neither God nor man."
 			}
 		],
-		"tag": ["political", "anarchism"]
+		"tag": ["political", "nsfw", "anarchism"]
 	},
 	{
 		"lines": [
@@ -2331,7 +2322,7 @@
 				"quote": "Murder is a crime, unless it was done by a police man."
 			}
 		],
-		"tag": ["political", "lyric"]
+		"tag": ["political", "nsfw", "lyric"]
 	},
 	{
 		"lines": [
@@ -2340,7 +2331,7 @@
 				"quote": "Society will only be free when the last capitalist is hung by the entrails of the last bureaucrat"
 			}
 		],
-		"tag": ["political", "anarchism"]
+		"tag": ["political", "nsfw", "anarchism"]
 	},
 	{
 		"lines": [
@@ -2349,7 +2340,7 @@
 				"quote": "We have always lived in slums and holes in the wall. We will know how to accommodate ourselves for a while. For you must not forget that we can also build. It is we who built these palaces and cities, here in Spain and America and everywhere. We, the workers. We can build others to take their place. And better ones. We are not in the least afraid of ruins. We are going to inherit the earth; there is not the slightest doubt about that. The bourgeoisie might blast and ruin its own world before it leaves the stage of history. We carry a new world here, in our hearts. That world is growing in this minute."
 			}
 		],
-		"tag": ["political", "anarchism"]
+		"tag": ["political", "nsfw", "anarchism"]
 	},
 	{
 		"lines": [
@@ -2358,7 +2349,7 @@
 				"quote": "It is no measure of health to be well adjusted to a profoundly sick society."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "nsfw"]
 	},
 	{
 		"lines": [
@@ -2367,7 +2358,7 @@
 				"quote": "When the prison, stake or scaffold can no longer silence the voice of the protesting minority, progress moves on a step, but not until then."
 			}
 		],
-		"tag": ["political", "anarchism"]
+		"tag": ["political", "nsfw", "anarchism"]
 	},
 	{
 		"lines": [
@@ -2376,7 +2367,7 @@
 				"quote": "Sous les pavés, la plage!"
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "nsfw"]
 	},
 	{
 		"lines": [
@@ -2385,7 +2376,7 @@
 				"quote": "The best way to predict the future is to design it."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "nsfw"]
 	},
 	{
 		"lines": [
@@ -2394,7 +2385,7 @@
 				"quote": "Is it surprising that prisons resemble factories, schools, barracks, hospitals, which all resemble prisons?"
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "nsfw"]
 	},
 	{
 		"lines": [
@@ -2403,7 +2394,7 @@
 				"quote": "Resignation is death. Life is revolt."
 			}
 		],
-		"tag": ["political", "anarchism"]
+		"tag": ["political", "nsfw", "anarchism"]
 	},
 	{
 		"lines": [
@@ -2412,7 +2403,7 @@
 				"quote": "We are cozy, cuddly, armed and dangerous ... and we will raze every fucking prison to the ground."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "nsfw"]
 	},
 	{
 		"lines": [
@@ -2421,7 +2412,7 @@
 				"quote": "Bombs and pistols alone do not make a revolution. The sword of revolution is sharpened on the whetting-stone of critical thought."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "nsfw"]
 	},
 	{
 		"lines": [
@@ -2430,7 +2421,7 @@
 				"quote": "Nobody in the world, nobody in history, has ever gotten their freedom by appealing to the moral senses of the people who were oppressing them."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "nsfw"]
 	},
 	{
 		"lines": [
@@ -2439,7 +2430,7 @@
 				"quote": "The state is nothing more than the sum total of the liberties denied to the individual by a society."
 			}
 		],
-		"tag": ["political", "anarchism"]
+		"tag": ["political", "nsfw", "anarchism"]
 	},
 	{
 		"lines": [
@@ -2448,7 +2439,7 @@
 				"quote": "Our aim is to agitate and disturb people. We're not selling bread, we're selling yeast."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "nsfw"]
 	},
 	{
 		"lines": [
@@ -2457,7 +2448,7 @@
 				"quote": "When we can't dream any longer we die."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "nsfw"]
 	},
 	{
 		"lines": [
@@ -2466,7 +2457,7 @@
 				"quote": "We anarchists do not want to emancipate the people; we want the people to emancipate themselves."
 			}
 		],
-		"tag": ["political", "anarchism"]
+		"tag": ["political", "nsfw", "anarchism"]
 	},
 	{
 		"lines": [
@@ -2475,7 +2466,7 @@
 				"quote": "À chacun selon ses besoins, de chacun selon ses moyens."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "nsfw"]
 	},
 	{
 		"lines": [
@@ -2484,7 +2475,7 @@
 				"quote": "To revolt is a natural tendency of life. Even a worm turns against the foot that crushes it. In general, the vitality and relative dignity of an animal can be measured by the intensity of its instinct to revolt."
 			}
 		],
-		"tag": ["political", "anarchism"]
+		"tag": ["political", "nsfw", "anarchism"]
 	},
 	{
 		"lines": [
@@ -2502,7 +2493,7 @@
 				"quote": "The domination of nature by man stems from the very real domination of human by human"
 			}
 		],
-		"tag": ["political", "anarchism"]
+		"tag": ["political", "nsfw", "anarchism"]
 	},
 	{
 		"lines": [
@@ -2524,7 +2515,7 @@
 				"quote": "In the rich man's house, there is nowhere to spit but in his face."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "nsfw"]
 	},
 	{
 		"lines": [
@@ -2542,7 +2533,7 @@
 				"quote": "C'est que le pouvoir est maudit, et c'est pour cela que je suis anarchiste."
 			}
 		],
-		"tag": ["political", "anarchism"]
+		"tag": ["political", "nsfw", "anarchism"]
 	},
 	{
 		"lines": [
@@ -2551,7 +2542,7 @@
 				"quote": "Ce n'est pas une miette de pain, c'est la moisson du monde entier qu'il faut à la race humaine, sans exploiteur et sans exploité."
 			}
 		],
-		"tag": ["political", "anarchism"]
+		"tag": ["political", "nsfw", "anarchism"]
 	},
 	{
 		"lines": [
@@ -2560,7 +2551,7 @@
 				"quote": "Quand la foule aujourd'hui muette, Comme l'Océan grondera, Qu'à mourir elle sera prête, La Commune se lèvera."
 			}
 		],
-		"tag": ["political", "anarchism"]
+		"tag": ["political", "nsfw", "anarchism"]
 	},
 	{
 		"lines": [
@@ -2596,7 +2587,7 @@
 				"quote": "I really feel like civilisation's already over. It's not ending but it's already done. We're all addicted to the concept that humanity equals civilisation and that's not the case. We need a global conversation to be able to decipher how we can live from this point forward. We have to redefine our relationship with our environment."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "nsfw"]
 	},
 	{
 		"lines": [
@@ -2623,7 +2614,7 @@
 				"quote": "What is it in us that turns a deaf ear to the cries of human suffering?"
 			}
 		],
-		"tag": ["political", "lyric"]
+		"tag": ["political", "nsfw", "lyric"]
 	},
 	{
 		"lines": [
@@ -2632,7 +2623,7 @@
 				"quote": "Where do you expect us to go when the bombs fall?"
 			}
 		],
-		"tag": ["political", "lyric"]
+		"tag": ["political", "nsfw", "lyric"]
 	},
 	{
 		"lines": [
@@ -2641,7 +2632,7 @@
 				"quote": "A good song should make you wanna tap your foot and get with your girl. A great song should destroy cops and set fire to the suburbs. I'm only interested in writing great songs."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "nsfw"]
 	},
 	{
 		"lines": [
@@ -2650,7 +2641,7 @@
 				"quote": "Yes I know my enemies. They're the teachers who taught me to fight me, compromise, conformity, assimilation, submission, ignorance, hypocrisy, brutality, the elite, all of which are American dreams."
 			}
 		],
-		"tag": ["political", "lyric"]
+		"tag": ["political", "nsfw", "lyric"]
 	},
 	{
 		"lines": [
@@ -2677,7 +2668,7 @@
 				"quote": "Is all the world jails and churches?"
 			}
 		],
-		"tag": ["political", "lyric"]
+		"tag": ["political", "nsfw", "lyric"]
 	},
 	{
 		"lines": [
@@ -2713,7 +2704,7 @@
 				"quote": "Parmi les causes qui dans l'histoire de l'humanité ont déjà fait disparaître tant de civilisations successives, il faudrait compter en première ligne la brutale violence avec laquelle la plupart des nations traitaient la terre nourricière."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "nsfw"]
 	},
 	{
 		"lines": [
@@ -2812,7 +2803,7 @@
 				"quote": "Sometime Depressed But Always Antifascist"
 			}
 		],
-		"tag": ["political", "antifascism"]
+		"tag": ["political", "nsfw", "antifascism"]
 	},
 	{
 		"lines": [
@@ -2840,7 +2831,7 @@
 				"quote": "Do you believe in life after work?"
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "nsfw"]
 	},
 	{
 		"lines": [
@@ -3283,7 +3274,7 @@
 				"quote": "The news is what's left of the truth after its manipulation by the ruling class."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "nsfw"]
 	},
 	{
 		"lines": [
@@ -3364,7 +3355,7 @@
 				"quote": "Let this radicalize you rather than lead you to despair"
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "nsfw"]
 	},
 	{
 		"lines": [
@@ -3557,7 +3548,7 @@
 				"quote": "\"I'd rather die on my feet than live on my knees\""
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "nsfw"]
 	},
 	{
 		"lines": [
@@ -3611,7 +3602,7 @@
 				"quote": "You can kill the revolutionary but you can never kill the revolution."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "nsfw"]
 	},
 	{
 		"lines": [
@@ -3620,7 +3611,7 @@
 				"quote": "Nothing is more important than stopping fascism, because fascism is gonna stop us all."
 			}
 		],
-		"tag": ["political", "antifascism"]
+		"tag": ["political", "nsfw", "antifascism"]
 	},
 	{
 		"lines": [
@@ -3629,7 +3620,7 @@
 				"quote": "We're gonna have to do more than talk. We're gonna have to do more than listen. We're gonna have to do more than learn. We're gonna have to start practicing and that's very hard."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "nsfw"]
 	},
 	{
 		"lines": [
@@ -3638,7 +3629,7 @@
 				"quote": "If you walk through life and don't help anybody, you haven't had much of a life"
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "nsfw"]
 	},
 	{
 		"lines": [
@@ -3656,7 +3647,7 @@
 				"quote": "Politicians argue for their own cause. Generals talk of peace but they want war"
 			}
 		],
-		"tag": ["political", "lyric"]
+		"tag": ["political", "nsfw", "lyric"]
 	},
 	{
 		"lines": [
@@ -3683,7 +3674,7 @@
 				"quote": "The great divide between the rich and the poor/ The powerful and the weak/ The haves and the have-nots/ It's a world of contradictions"
 			}
 		],
-		"tag": ["political", "lyric"]
+		"tag": ["political", "nsfw", "lyric"]
 	},
 	{
 		"lines": [
@@ -3898,7 +3889,7 @@
 				"quote": "On ira, S'aimer sur les barricades, Cramer toute la capitale, S'tenir la main sur les toits, Mais promis c'est amical, Mais promis c'est amical."
 			}
 		],
-		"tag": ["political", "lyric"]
+		"tag": ["political", "nsfw", "lyric"]
 	},
 	{
 		"lines": [
@@ -4015,7 +4006,7 @@
 				"quote": "I define success as not working, and I live like a king"
 			}
 		],
-		"tag": ["political", "lyric"]
+		"tag": ["political", "nsfw", "lyric"]
 	},
 	{
 		"lines": [
@@ -4042,7 +4033,7 @@
 				"quote": "Lancer un pavé dans la mare ou une vitrine, c'est tout c'qui reste quand le dialogue est rompu."
 			}
 		],
-		"tag": ["political", "lyric"]
+		"tag": ["political", "nsfw", "lyric"]
 	},
 	{
 		"lines": [
@@ -4051,7 +4042,7 @@
 				"quote": "On les a taxés d'incivisme et d'ignorance (Comme d'hab'), ils ont répondu par la légitime violence (Eh ouais)."
 			}
 		],
-		"tag": ["political", "lyric"]
+		"tag": ["political", "nsfw", "lyric"]
 	},
 	{
 		"lines": [
@@ -4115,7 +4106,7 @@
 				"quote": "Pourquoi tu joues les rebelles avec des idées toutes faites, si quand tu croises ton patron tu penses qu'à faire des courbettes ?"
 			}
 		],
-		"tag": ["political", "lyric"]
+		"tag": ["political", "nsfw", "lyric"]
 	},
 	{
 		"lines": [
@@ -4259,7 +4250,7 @@
 				"quote": "The price of your greed is your son and your daughter, what you gon' do when there's blood in the water?"
 			}
 		],
-		"tag": ["political", "lyric"]
+		"tag": ["political", "nsfw", "lyric"]
 	},
 	{
 		"lines": [
@@ -4277,7 +4268,7 @@
 				"quote": "When the last tree's fallen, the animal can't hide, money won't solve it : what's your alibi?"
 			}
 		],
-		"tag": ["political", "lyric"]
+		"tag": ["political", "nsfw", "lyric"]
 	},
 	{
 		"lines": [
@@ -4304,7 +4295,7 @@
 				"quote": "Is it time to speak up or time for silence?\\nTime for peace or is it time for violence?\\nIs there anybody out there that's payin' attention?"
 			}
 		],
-		"tag": ["political", "lyric"]
+		"tag": ["political", "nsfw", "lyric"]
 	},
 	{
 		"lines": [
@@ -4313,7 +4304,7 @@
 				"quote": "Do you have enough love in your heart, to go and get your hands dirty?"
 			}
 		],
-		"tag": ["political", "lyric"]
+		"tag": ["political", "nsfw", "lyric"]
 	},
 	{
 		"lines": [
@@ -4322,7 +4313,7 @@
 				"quote": "Or maybe, tear it apart.\\nStart with assumption, that a million people are smart,\\nSmarter than one."
 			}
 		],
-		"tag": ["political", "lyric"]
+		"tag": ["political", "nsfw", "lyric"]
 	},
 	{
 		"lines": [
@@ -4331,7 +4322,7 @@
 				"quote": "We are the queer ! We are the whore !\\nAmmunition in the class war; We are worker, We love our queen, We sacrifice."
 			}
 		],
-		"tag": ["political", "lyric"]
+		"tag": ["political", "nsfw", "lyric"]
 	},
 	{
 		"lines": [
@@ -4340,7 +4331,7 @@
 				"quote": "We are the whore ! We are the queer !"
 			}
 		],
-		"tag": ["political", "lyric"]
+		"tag": ["political", "nsfw", "lyric"]
 	},
 	{
 		"lines": [
@@ -4349,7 +4340,7 @@
 				"quote": "I think that our kids will probably see the end of humanity as we know it, cause this world’s about to blow it."
 			}
 		],
-		"tag": ["political", "lyric"]
+		"tag": ["political", "nsfw", "lyric"]
 	},
 	{
 		"lines": [
@@ -4358,7 +4349,7 @@
 				"quote": "Will they see what they saw in ancient Rome, the destruction of the home? Will they see the end of civility?"
 			}
 		],
-		"tag": ["political", "lyric"]
+		"tag": ["political", "nsfw", "lyric"]
 	},
 	{
 		"lines": [
@@ -4376,7 +4367,7 @@
 				"quote": "History is just an alibi; It’s believing every lie man has ever dared to write."
 			}
 		],
-		"tag": ["political", "lyric"]
+		"tag": ["political", "nsfw", "lyric"]
 	},
 	{
 		"lines": [
@@ -4676,7 +4667,7 @@
 				"quote": "this does not help your cause - guy who hates you and your cause"
 			}
 		],
-		"tag": ["political", "meme"]
+		"tag": ["political", "nsfw", "meme"]
 	},
 	{
 		"lines": [
@@ -4685,7 +4676,7 @@
 				"quote": "La retraite a 60 ans et le kebab a 5€"
 			}
 		],
-		"tag": ["political", "meme"]
+		"tag": ["political", "nsfw", "meme"]
 	},
 	{
 		"lines": [
@@ -4775,7 +4766,7 @@
 				"quote": "We live in capitalism. Its power seems inescapable. So did the divine right of kings."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "nsfw"]
 	},
 	{
 		"lines": [
@@ -4784,7 +4775,7 @@
 				"quote": "Any human power can be resisted and changed by human beings."
 			}
 		],
-		"tag": "political"
+		"tag": ["political", "nsfw"]
 	},
 	{
 		"lines": [

@@ -6,7 +6,7 @@ import re
 from collections import Counter
 from pathlib import Path
 from flask import Blueprint, render_template, request, redirect, url_for, current_app, abort
-from .quote_store import load_inbox, add_to_inbox, quote_tags
+from .quote_store import load_inbox, add_to_inbox, quote_tags, quote_key
 
 bp = Blueprint("admin", __name__)
 
@@ -14,12 +14,23 @@ DATE_PATTERN = re.compile(r"^(\*|[0-6]) (\*|\d{2})/(\*|\d{2})/(\*|\d{4})$")
 TAG_PATTERN = re.compile(r"^[a-z0-9_]+$")
 
 
-def known_tags() -> list[str]:
+def all_quotes() -> list[dict]:
+    """quotes.json plus the inbox quotes not already in it, newest first."""
     path = Path(current_app.static_folder) / "data/quotes.json"
     with open(path, "r", encoding="utf-8") as file:
-        quotes = json.load(file) + load_inbox()
-    counts = Counter(tag for q in quotes for tag in quote_tags(q))
-    return [tag for tag, _ in counts.most_common()]  # most used first
+        committed = json.load(file)
+    known = {quote_key(q) for q in committed}
+    pending = [q for q in load_inbox() if quote_key(q) not in known]
+    return [
+        {"lines": q["lines"], "tags": quote_tags(q), "date": q.get("date"), "pending": is_pending}
+        for quotes, is_pending in ((pending, True), (committed, False))
+        for q in reversed(quotes)
+    ]
+
+
+def tag_counts(quotes: list[dict]) -> list[tuple[str, int]]:
+    """(tag, number of quotes) from all_quotes(), most used first."""
+    return Counter(tag for q in quotes for tag in q["tags"]).most_common()
 
 
 OPENING_CONTEXT = set(" \t\n([{\u2018\u201c\u2014\u2013-/")
@@ -106,12 +117,17 @@ def add_quote():
             add_to_inbox(quote)
             return redirect(url_for("admin.add_quote", added=1), code=303)
 
+    quotes = all_quotes()
+    counts = tag_counts(quotes)
     return render_template(
         "quotes/add_quote.html",
+        browsing=request.method == "GET" and request.args.get("view") == "list",
+        quotes=quotes,
+        tag_counts=counts,
         errors=errors,
         form=request.form,
         added=request.args.get("added") == "1",
-        tags=known_tags(),
+        tags=[tag for tag, _ in counts],
         selected_tags=tags_from_form(request.form),
         pending=list(reversed(load_inbox())),
     ), (400 if errors else 200)

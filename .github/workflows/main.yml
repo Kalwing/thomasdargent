@@ -29,14 +29,15 @@ jobs:
         run: echo "PYTHONPATH=$PYTHONPATH:$(pwd)" >> $GITHUB_ENV
       - name: List files
         run: ls -R
-      - name: Run python tests
-        run: python -m pytest
       - name: Set up Node.js
         uses: actions/setup-node@v3
         with:
           node-version: '20'
       - name: Install Node.js dependencies
         run: npm install
+      # After npm install: one test builds the templates with Parcel
+      - name: Run python tests
+        run: python -m pytest
       - name: Run Flask server and HTML accessibility tests
         run: |
           # Start the Flask server in the background
@@ -53,7 +54,7 @@ jobs:
           # Run the first test and capture its exit code
           node tests/axe-core.test.js
           # Run the second test and update the exit code if necessary
-          node tests/pa11y.test.js || EXIT_CODE=$?
+          node tests/pa11y.test.js && node tests/browse.test.js || EXIT_CODE=$?
           echo $EXIT_CODE
           # Kill the Flask server
           (kill $SERVER_PID 2>/dev/null || echo "Server process already exited")

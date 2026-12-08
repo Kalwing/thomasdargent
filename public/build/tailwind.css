@@ -1806,6 +1806,9 @@ input:where([type='file']):focus {
 .mb-12 {
   margin-bottom: 3rem;
 }
+.mb-2 {
+  margin-bottom: 0.5rem;
+}
 .mb-3 {
   margin-bottom: 0.75rem;
 }
@@ -3330,14 +3333,44 @@ input:where([type='file']):focus {
   top: -0.35rem;
 }
 
-.aria-pressed\:bg-pacific-blue-600[aria-pressed="true"] {
+.has-\[\:checked\]\:bg-pacific-blue-600:has(:checked) {
   --tw-bg-opacity: 1;
   background-color: rgb(22 101 127 / var(--tw-bg-opacity, 1));
 }
 
-.aria-pressed\:text-gray-100[aria-pressed="true"] {
+.has-\[\:checked\]\:text-gray-100:has(:checked) {
   --tw-text-opacity: 1;
   color: rgb(247 246 243 / var(--tw-text-opacity, 1));
+}
+
+.has-\[\:focus-visible\]\:outline:has(:focus-visible) {
+  outline-style: solid;
+}
+
+.has-\[\:focus-visible\]\:outline-2:has(:focus-visible) {
+  outline-width: 2px;
+}
+
+.has-\[\:focus-visible\]\:outline-offset-2:has(:focus-visible) {
+  outline-offset: 2px;
+}
+
+.has-\[\:focus-visible\]\:outline-pacific-blue-900:has(:focus-visible) {
+  outline-color: #1c475d;
+}
+
+.aria-\[current\=page\]\:bg-pacific-blue-600[aria-current="page"] {
+  --tw-bg-opacity: 1;
+  background-color: rgb(22 101 127 / var(--tw-bg-opacity, 1));
+}
+
+.aria-\[current\=page\]\:text-gray-100[aria-current="page"] {
+  --tw-text-opacity: 1;
+  color: rgb(247 246 243 / var(--tw-text-opacity, 1));
+}
+
+.aria-\[current\=page\]\:no-underline[aria-current="page"] {
+  text-decoration-line: none;
 }
 
 .dark\:block:is(.dark *) {

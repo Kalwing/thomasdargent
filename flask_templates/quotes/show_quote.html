@@ -40,7 +40,7 @@
 					{% endfor %}
 				</blockquote>
 				<button
-					hx-get="{{ url_for('api.quote_giver') }}?avoid=political&avoid=mass_effect&avoid=spiderman"
+					hx-get="{{ url_for('api.quote_giver') }}?avoid=nsfw&avoid=mass_effect&avoid=spiderman"
 					hx-target="#quote-container"
 					hx-swap="innerHTML"
 					class="mt-8 bg-pacific-blue-500 bg-opacity-30 p-1 text-pacific-blue-600 transition-all hover:-translate-y-[5px] hover:bg-opacity-50">

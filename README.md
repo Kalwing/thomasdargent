@@ -57,6 +57,7 @@ If someone try to to use some of this as a basis for something else...
 New quotes go to an inbox file (`quotes_inbox.json` next to `dist/`, or `$QUOTES_INBOX`), which deploys don't touch, and are served right away. The Flask process needs write access to that folder.
 
 - Each deploy from CI commits the inbox quotes to `public/data/quotes.json`, then the server drops them from the inbox once they are live.
+- `/api/quotes/add?view=list` (Browse tab) lists all quotes with search and tag filters, behind the same password.
 - `npm run pullQuotes`: copies the server inbox into your local `public/data/quotes.json` (to edit them before they are committed).
 
 ## Deployment

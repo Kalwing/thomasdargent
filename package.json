@@ -14,7 +14,7 @@
 		"deploy": "./scripts/deploy.sh",
 		"pullQuotes": "./scripts/pull_quotes.sh",
 		"testPy": "PATH=\"$PWD/.venv/bin:$PATH\" coverage run -m pytest",
-		"testHTML": "PATH=\"$PWD/.venv/bin:$PATH\" python -m flask_app.app & SERVER_PID=$! && sleep 5 && node tests/axe-core.test.js && node tests/pa11y.test.js || EXIT_CODE=$? && (kill $SERVER_PID 2>/dev/null || echo \"Server process already exited\") && exit ${EXIT_CODE:-0}",
+		"testHTML": "PATH=\"$PWD/.venv/bin:$PATH\" python -m flask_app.app & SERVER_PID=$! && sleep 5 && node tests/axe-core.test.js && node tests/pa11y.test.js && node tests/browse.test.js || EXIT_CODE=$? && (kill $SERVER_PID 2>/dev/null || echo \"Server process already exited\") && exit ${EXIT_CODE:-0}",
 		"testJS": "mocha"
 	},
 	"author": "",

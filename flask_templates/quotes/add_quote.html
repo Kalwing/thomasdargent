@@ -4,7 +4,7 @@
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<meta name="robots" content="noindex" />
-		<title>Add a quote</title>
+		<title>{{ 'All quotes' if browsing else 'Add a quote' }}</title>
 		<!-- Use static CSS from /public/build/tailwind.css -->
 		<link rel="stylesheet" href="../../public/build/tailwind.css" />
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -15,7 +15,51 @@
 	</head>
 	<body class="min-h-screen bg-gray-100 font-body text-gray-900">
 		<main class="mx-auto max-w-[38rem] px-3 py-10">
-			<h1 class="mb-6 text-2xl">Add a quote</h1>
+			<nav aria-label="Quotes" class="mb-6 flex gap-2">
+				<a href="?view=add" class="px-2 py-1 text-pacific-blue-600 underline hover:text-pacific-blue-900 aria-[current=page]:bg-pacific-blue-600 aria-[current=page]:text-gray-100 aria-[current=page]:no-underline" aria-current="{{ 'false' if browsing else 'page' }}">Add</a>
+				<a href="?view=list" class="px-2 py-1 text-pacific-blue-600 underline hover:text-pacific-blue-900 aria-[current=page]:bg-pacific-blue-600 aria-[current=page]:text-gray-100 aria-[current=page]:no-underline" aria-current="{{ 'page' if browsing else 'false' }}">Browse ({{ quotes|length }})</a>
+			</nav>
+			<h1 class="mb-6 text-2xl">{{ 'All quotes' if browsing else 'Add a quote' }}</h1>
+
+			{% if browsing %}
+			<div id="filters" hidden class="mb-6 flex flex-col gap-4">
+				<label class="flex flex-col gap-1">
+					Search quote or author
+					<input id="search" type="search" autocomplete="off" class="bg-gray-100" />
+				</label>
+				<fieldset>
+					<legend class="mb-2">Tags</legend>
+					<div class="flex flex-wrap gap-2">
+						{% for tag, count in tag_counts %}
+						<label
+							class="cursor-pointer border border-pacific-blue-600 px-2 py-1 text-sm text-pacific-blue-600 hover:bg-pacific-blue-100 has-[:checked]:bg-pacific-blue-600 has-[:checked]:text-gray-100 has-[:focus-visible]:outline has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-pacific-blue-900">
+							<input type="checkbox" name="filter" value="{{ tag }}" class="sr-only" />
+							{{ tag }} {{ count }}
+						</label>
+						{% endfor %}
+					</div>
+				</fieldset>
+				<p id="count" role="status" class="text-sm text-gray-700">{{ quotes|length }} / {{ quotes|length }}</p>
+			</div>
+			<p id="empty" hidden class="bg-gray-200 p-3">No quote matches.</p>
+			<ul id="quotes" class="flex flex-col gap-3">
+				{% for quote in quotes %}
+				<li data-tags="{{ quote.tags|join(' ') }}" class="border-l-4 border-pink-400 bg-gray-200 p-3">
+					<div class="text flex flex-col gap-2">
+						{% for line in quote.lines %}
+						<div>
+							<p>{{ line.quote.replace('\\n', '<br/> ').replace('\n', '<br/> ')|safe }}</p>
+							{% if line.author %}<p class="text-sm">— {{ line.author }}</p>{% endif %}
+						</div>
+						{% endfor %}
+					</div>
+					<p class="mt-2 text-sm text-gray-700">
+						{{ quote.tags|join(' · ') }}{% if quote.date %} · {{ quote.date }}{% endif %}{% if quote.pending %} · not yet in git{% endif %}
+					</p>
+				</li>
+				{% endfor %}
+			</ul>
+			{% else %}
 
 			{% if added %}
 			<p role="status" class="mb-6 bg-pacific-blue-100 p-3 text-pacific-blue-900">
@@ -124,7 +168,50 @@
 				</ul>
 			</section>
 			{% endif %}
+			{% endif %}
 		</main>
+		{% if browsing %}
+		<script>
+			// Look-alike characters match what is easy to type: é/e, …/..., œ/oe, dashes, curly quotes
+			const normalize = (text) =>
+				text
+					.normalize('NFKD')
+					.replace(/\p{Diacritic}/gu, '')
+					.replace(/[‘’]/g, "'")
+					.replace(/[“”]/g, '"')
+					.replace(/[‐-―−]/g, '-')
+					.toLowerCase()
+					.replace(/œ/g, 'oe')
+					.replace(/æ/g, 'ae');
+			const search = document.getElementById('search');
+			// Index once, while every card is still displayed (innerText needs it)
+			const cards = [...document.querySelectorAll('#quotes > li')].map((card) => ({
+				card,
+				text: normalize(card.querySelector('.text').innerText),
+				tags: card.dataset.tags.split(' '),
+			}));
+			const filter = () => {
+				const words = normalize(search.value).split(/\s+/);
+				const tags = [...document.querySelectorAll('[name=filter]:checked')].map((box) => box.value);
+				let shown = 0;
+				for (const quote of cards) {
+					const match =
+						words.every((word) => quote.text.includes(word)) &&
+						tags.every((tag) => quote.tags.includes(tag));
+					quote.card.hidden = !match;
+					if (match) shown++;
+				}
+				document.getElementById('count').textContent = `${shown} / ${cards.length}`;
+				document.getElementById('empty').hidden = shown > 0;
+			};
+			const filters = document.getElementById('filters');
+			filters.hidden = false;
+			filters.addEventListener('input', filter);
+			filters.addEventListener('change', filter);
+			// Fires after the browser has refilled the fields on back/reload
+			window.addEventListener('pageshow', filter);
+		</script>
+		{% else %}
 		<script>
 			const addLine = document.getElementById('add-line');
 			addLine.hidden = false;
@@ -136,5 +223,6 @@
 				copy.querySelector('textarea').focus();
 			});
 		</script>
+		{% endif %}
 	</body>
 </html>

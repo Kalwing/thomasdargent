@@ -64,15 +64,15 @@ def add_to_inbox(quote: dict):
     write_json_list(path, read_json_list(path) + [quote])
 
 
-def _key(quote: dict) -> str:
+def quote_key(quote: dict) -> str:
     return json.dumps(quote, sort_keys=True, ensure_ascii=False)
 
 
 def merge(inbox_file: Path, quotes_file: Path) -> int:
     """Append inbox quotes missing from quotes_file. Returns how many were added."""
     quotes = read_json_list(quotes_file)
-    known = {_key(q) for q in quotes}
-    new = [q for q in read_json_list(inbox_file) if _key(q) not in known]
+    known = {quote_key(q) for q in quotes}
+    new = [q for q in read_json_list(inbox_file) if quote_key(q) not in known]
     if new:
         _append_to_json_array(Path(quotes_file), new)
     return len(new)
@@ -95,8 +95,8 @@ def prune(inbox_file: Path, quotes_file: Path) -> int:
     inbox = read_json_list(inbox_file)
     if not inbox:
         return 0
-    known = {_key(q) for q in read_json_list(quotes_file)}
-    kept = [q for q in inbox if _key(q) not in known]
+    known = {quote_key(q) for q in read_json_list(quotes_file)}
+    kept = [q for q in inbox if quote_key(q) not in known]
     if len(kept) != len(inbox):
         write_json_list(inbox_file, kept)
     return len(inbox) - len(kept)
