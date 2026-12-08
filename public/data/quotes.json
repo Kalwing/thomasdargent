@@ -4858,5 +4858,161 @@
 			}
 		],
 		"tag": "dev"
+	},
+	{
+		"lines": [
+			{
+				"author": "James Baldwin",
+				"quote": "If I love you, I have to make you conscious of the things you don’t see."
+			}
+		],
+		"tag": "love"
+	},
+	{
+		"lines": [
+			{
+				"author": "James Baldwin",
+				"quote": "I am terrified at the moral apathy and the death of the heart"
+			}
+		],
+		"tag": [
+			"existential",
+			"love"
+		]
+	},
+	{
+		"lines": [
+			{
+				"author": "James Baldwin",
+				"quote": "There is a reason, after all, that some people wish to colonize the moon, and others dance before it as an ancient friend."
+			}
+		],
+		"tag": [
+			"political",
+			"anarchism",
+			"nsfw"
+		]
+	},
+	{
+		"lines": [
+			{
+				"author": "James Baldwin",
+				"quote": "The world will change, because it has to change."
+			}
+		],
+		"tag": [
+			"political",
+			"motivational",
+			"existential"
+		]
+	},
+	{
+		"lines": [
+			{
+				"author": "James Baldwin",
+				"quote": "You think your pain and your heartbreak are unprecedented in the history of the world, but then you read. It was Dostoevsky and Dickens who taught me that the things that tormented me most were the very things that connected me with all the people who were alive, or who ever had been alive. Only if we face these open wounds in ourselves can we understand them in other people. An artist is a sort of emotional or spiritual historian. His role is to make you realize the doom and glory of knowing who you are and what you are. He has to tell, because nobody else can tell, what it is like to be alive."
+			}
+		],
+		"tag": [
+			"existential",
+			"love",
+			"art"
+		]
+	},
+	{
+		"lines": [
+			{
+				"author": "James Baldwin",
+				"quote": "I’m aware that I and the people I love may perish in the morning. \\nI know that. But there’s light on our faces now."
+			}
+		],
+		"tag": [
+			"motivational",
+			"existential",
+			"love"
+		]
+	},
+	{
+		"lines": [
+			{
+				"author": "James Baldwin",
+				"quote": "Anyone who has ever struggled with poverty knows how extremely expensive it is to be poor."
+			}
+		],
+		"tag": [
+			"political",
+			"nsfw"
+		]
+	},
+	{
+		"lines": [
+			{
+				"author": "James Baldwin",
+				"quote": "I’m terrified at the moral apathy, the death of the heart which is happening in my country. \\nThese people have deluded themselves for so long, they really don’t think I’m human. I base this on their conduct, not on what they say... \\nthey have become moral monsters."
+			}
+		],
+		"tag": [
+			"political",
+			"existential"
+		]
+	},
+	{
+		"lines": [
+			{
+				"author": "James Baldwin",
+				"quote": "The place in which I’ll fit will not exist until I make it."
+			}
+		],
+		"tag": [
+			"motivational",
+			"existential"
+		]
+	},
+	{
+		"lines": [
+			{
+				"author": "James Baldwin",
+				"quote": "You could be that monster, you could be that cop. And you have to decide, in yourself, not to be."
+			}
+		],
+		"tag": [
+			"political",
+			"motivational",
+			"existential",
+			"nsfw"
+		]
+	},
+	{
+		"lines": [
+			{
+				"author": "James Baldwin",
+				"quote": "The children are always ours, every single one of them, all over the globe; and I am beginning to suspect that whoever is incapable of recognizing this may be incapable of morality."
+			}
+		],
+		"tag": [
+			"political",
+			"nsfw"
+		]
+	},
+	{
+		"lines": [
+			{
+				"author": "James Baldwin",
+				"quote": "I can’t believe what you say because I see what you do."
+			}
+		],
+		"tag": [
+			"political",
+			"basic"
+		]
+	},
+	{
+		"lines": [
+			{
+				"author": "James Baldwin",
+				"quote": "It took many years of vomiting up all the filth I’d been taught about myself, and half-believed, before I was able to walk on the earth as though I had a right to be here."
+			}
+		],
+		"tag": "existential"
 	}
 ]
