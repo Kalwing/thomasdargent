@@ -208,7 +208,7 @@
 				"quote": "Nobody ever fell in love without being a little bit brave."
 			}
 		],
-		"tag": "mass_effect"
+		"tag": ["mass_effect", "motivational"]
 	},
 	{
 		"lines": [
@@ -217,7 +217,7 @@
 				"quote": "I am not perfect, but I have purpose."
 			}
 		],
-		"tag": "mass_effect"
+		"tag": ["mass_effect", "motivational"]
 	},
 	{
 		"lines": [
@@ -226,7 +226,7 @@
 				"quote": "You did good, son. You did good. I’m proud of you."
 			}
 		],
-		"tag": "mass_effect"
+		"tag": ["mass_effect", "motivational"]
 	},
 	{
 		"lines": [
@@ -235,7 +235,7 @@
 				"quote": "You are a champion to the Krogan people, a friend of Clan Urdnot, and a brother to me. To every Krogan born after this day, the name ‘Shepard’ will mean ‘Hero’! Now, let's show them why!"
 			}
 		],
-		"tag": "mass_effect"
+		"tag": ["mass_effect", "motivational"]
 	},
 	{
 		"lines": [
@@ -280,7 +280,7 @@
 				"quote": "I won't let fear compromise who I am."
 			}
 		],
-		"tag": "mass_effect"
+		"tag": ["mass_effect", "motivational"]
 	},
 	{
 		"lines": [
@@ -307,7 +307,7 @@
 				"quote": "There is no other reason to exist other than the hope the next day will bring change. And if it doesn't, there is always the next."
 			}
 		],
-		"tag": "mass_effect"
+		"tag": ["mass_effect", "motivational"]
 	},
 	{
 		"lines": [
@@ -334,7 +334,7 @@
 				"quote": "Only your actions will be remembered, choose them well."
 			}
 		],
-		"tag": "mass_effect"
+		"tag": ["mass_effect", "motivational"]
 	},
 	{
 		"lines": [
@@ -343,7 +343,7 @@
 				"quote": "But take heart! Look around you! You're not in this fight alone. We face our enemy together, and together, we will defeat them!"
 			}
 		],
-		"tag": "mass_effect"
+		"tag": ["mass_effect", "motivational"]
 	},
 	{
 		"lines": [
@@ -428,7 +428,7 @@
 				"quote": "Anything that isn’t constantly challenged grows weak"
 			}
 		],
-		"tag": "mass_effect"
+		"tag": ["mass_effect", "motivational"]
 	},
 	{
 		"lines": [
@@ -473,7 +473,7 @@
 				"quote": "Words mean nothing until you put them into action."
 			}
 		],
-		"tag": "mass_effect"
+		"tag": ["mass_effect", "motivational"]
 	},
 	{
 		"lines": [
@@ -482,7 +482,7 @@
 				"quote": "Some people think asking for help is a sign of weakness. That's just being stupid and stubborn. No matter how strong you are, allies can make you stronger."
 			}
 		],
-		"tag": "mass_effect"
+		"tag": ["mass_effect", "motivational"]
 	},
 	{
 		"lines": [
@@ -680,7 +680,7 @@
 				"quote": "If these are our final days, I want to spend them protecting these people."
 			}
 		],
-		"tag": "mass_effect"
+		"tag": ["mass_effect", "motivational"]
 	},
 	{
 		"lines": [
@@ -734,7 +734,7 @@
 				"quote": "In the darkest hour, there is always a way out."
 			}
 		],
-		"tag": "mass_effect"
+		"tag": ["mass_effect", "motivational"]
 	},
 	{
 		"lines": [
@@ -770,7 +770,7 @@
 				"quote": "Grief and fear cannot rule you; let them be your faithful servants, protective of their mistress. Loss serves a huntress like fuel serves fire."
 			}
 		],
-		"tag": "mass_effect"
+		"tag": ["mass_effect", "motivational"]
 	},
 	{
 		"lines": [
@@ -806,7 +806,7 @@
 				"quote": "I believed in a new beginning. Still do. I have to. We're in it."
 			}
 		],
-		"tag": "mass_effect"
+		"tag": ["mass_effect", "motivational"]
 	},
 	{
 		"lines": [
@@ -824,7 +824,7 @@
 				"quote": "Every great moment in our history began with a dream."
 			}
 		],
-		"tag": "mass_effect"
+		"tag": ["mass_effect", "motivational"]
 	},
 	{
 		"lines": [
@@ -833,7 +833,7 @@
 				"quote": "When your back is against the wall, use it."
 			}
 		],
-		"tag": "mass_effect"
+		"tag": ["mass_effect", "motivational"]
 	},
 	{
 		"lines": [
@@ -860,7 +860,7 @@
 				"quote": "People are messy, awkward, sometimes selfish or cruel. But they're trying. And I'm going to make sure they have a chance"
 			}
 		],
-		"tag": "mass_effect"
+		"tag": ["mass_effect", "motivational"]
 	},
 	{
 		"lines": [
@@ -932,7 +932,7 @@
 				"quote": "Yeah, I don't know Garrus. But I'm sure as hell gonna give it my best shot."
 			}
 		],
-		"tag": "mass_effect"
+		"tag": ["mass_effect", "motivational"]
 	},
 	{
 		"lines": [
@@ -1035,7 +1035,7 @@
 				"quote": "Nobody is giving up. Not those turians. Not me. Not you."
 			}
 		],
-		"tag": "mass_effect"
+		"tag": ["mass_effect", "motivational"]
 	},
 	{
 		"lines": [
@@ -1098,7 +1098,7 @@
 				"quote": "You fought when no one else would. When nobody else believed you. You can do this. I know you can."
 			}
 		],
-		"tag": "mass_effect"
+		"tag": ["mass_effect", "motivational"]
 	},
 	{
 		"lines": [
@@ -1116,7 +1116,7 @@
 				"quote": "I've lost a few fights in my time - and i'm still here. It's because I always made sur the next one belonged to me. And the one after that."
 			}
 		],
-		"tag": "mass_effect"
+		"tag": ["mass_effect", "motivational"]
 	},
 	{
 		"lines": [
@@ -1125,7 +1125,7 @@
 				"quote": "You need to cut yourself some slack. Whatever it takes to get that data back from Cerberus, we're behind you."
 			}
 		],
-		"tag": "mass_effect"
+		"tag": ["mass_effect", "motivational"]
 	},
 	{
 		"lines": [
@@ -1298,7 +1298,7 @@
 				"quote": "But that fear's gonna keep me alive long enough to strike these bastards right through the heart."
 			}
 		],
-		"tag": "mass_effect"
+		"tag": ["mass_effect", "motivational"]
 	},
 	{
 		"lines": [
@@ -1338,7 +1338,7 @@
 				"quote": "Forgive the insubordination, but this old friend has an order for you... Go out there and give them hell. You were born to do this."
 			}
 		],
-		"tag": "mass_effect"
+		"tag": ["mass_effect", "motivational"]
 	},
 	{
 		"lines": [
@@ -1356,7 +1356,7 @@
 				"quote": "One word beat the monsters back to the abyss, and one word brought death to an ennemy none dared fight! That word was ‘Krogan’! And today the krogan rise again! Today we forge a new path and join the galaxies as allies in victory! Today... We win our future!"
 			}
 		],
-		"tag": "mass_effect"
+		"tag": ["mass_effect", "motivational"]
 	},
 	{
 		"lines": [
@@ -1365,7 +1365,7 @@
 				"quote": "The future is still out there. It is something my people could never say: there will be a tomorrow."
 			}
 		],
-		"tag": "mass_effect"
+		"tag": ["mass_effect", "motivational"]
 	},
 	{
 		"lines": [
@@ -1387,7 +1387,7 @@
 				"quote": "Do not waver. Victory is never won without difficult choices."
 			}
 		],
-		"tag": "mass_effect"
+		"tag": ["mass_effect", "motivational"]
 	},
 	{
 		"lines": [
@@ -1818,7 +1818,7 @@
 				"quote": "It's not tomorrow yet."
 			}
 		],
-		"tag": "mass_effect"
+		"tag": ["mass_effect", "motivational"]
 	},
 	{
 		"lines": [
@@ -3557,7 +3557,7 @@
 				"quote": "Maybe you’re right. Maybe we can’t win this. But we’ll fight you regardless! Just like we did Sovereign. Just like I’m doing now! However insignificant we may be. We will fight! We will sacrifice! And we will find a way! That’s what humans do!"
 			}
 		],
-		"tag": "mass_effect"
+		"tag": ["mass_effect", "motivational"]
 	},
 	{
 		"lines": [
@@ -3584,7 +3584,7 @@
 				"quote": "Despair is the enemy's greatest weapon. Do not let them wield it."
 			}
 		],
-		"tag": "mass_effect"
+		"tag": ["mass_effect", "motivational"]
 	},
 	{
 		"lines": [
@@ -3593,7 +3593,7 @@
 				"quote": "Parents aren't meant to be a goal or a finish line. We're the starting line. Where you go from there? It's all you. Remember that."
 			}
 		],
-		"tag": "mass_effect"
+		"tag": ["mass_effect", "motivational"]
 	},
 	{
 		"lines": [
@@ -4694,7 +4694,7 @@
 				"quote": "They say it's a suicide mission. I intend to prove them wrong."
 			}
 		],
-		"tag": "mass_effect"
+		"tag": ["mass_effect", "motivational"]
 	},
 	{
 		"lines": [
@@ -4739,7 +4739,7 @@
 				"quote": "Well I've got only one life,but I'll make damn sure the Reapers know my name by the end of it."
 			}
 		],
-		"tag": "mass_effect"
+		"tag": ["mass_effect", "motivational"]
 	},
 	{
 		"lines": [
@@ -5014,5 +5014,15 @@
 			}
 		],
 		"tag": "existential"
+	},
+	{
+		"lines": [
+			{
+				"author": "Me",
+				"quote": "Hope you rot in hell EA"
+			}
+		],
+		"tag": ["date", "mass_effect"],
+		"date": "* 07/11/*"
 	}
 ]
