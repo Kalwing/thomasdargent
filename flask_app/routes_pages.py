@@ -22,7 +22,7 @@ def brevo_error_example():
 @bp.route("/mass_effect_quote/")
 @bp.route("/mass_effect_quote")
 def mass_effect_quote():
-    quote = pick_quote(tag='mass_effect')
+    quote = pick_quote(tags='mass_effect')
     for i in range(len(quote["lines"])):
         quote["lines"][i]["quote"] = quote["lines"][i]["quote"].replace('\n', "<br/>")
     prefix = "quotes/"

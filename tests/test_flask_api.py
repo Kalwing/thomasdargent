@@ -60,14 +60,14 @@ def test_quote_date(client):
     assert "author" in keys and "quote" in keys
 
     date = datetime.date(1997, 2, 18)
-    quote = pick_quote(date=date, tag="date", date_freq=1)
+    quote = pick_quote(date=date, tags="date", date_freq=1)
     assert "author" in quote['lines'][0] and "quote" in quote['lines'][0]
 
     date = datetime.date(2024, 9, 15)  # There's a quote that falls only in september
-    quote = pick_quote(date=date, tag="date", date_freq=1)
+    quote = pick_quote(date=date, tags="date", date_freq=1)
     assert "author" in quote['lines'][0] and "quote" in quote['lines'][0]
 
-    quote = pick_quote(tag="date", date_freq=1)
+    quote = pick_quote(tags="date", date_freq=1)
     assert "author" in quote['lines'][0] and "quote" in quote['lines'][0]
 
 def test_date(client):

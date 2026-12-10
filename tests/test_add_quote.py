@@ -1,4 +1,5 @@
 import json
+import datetime
 import re
 import shutil
 import subprocess
@@ -173,17 +174,60 @@ def test_avoided_tag_skipped_within_a_tag(client, inbox):
     quote_store.add_to_inbox({"lines": [{"author": "", "quote": "hidden"}], "tag": ["only_here", "political"]})
     quote_store.add_to_inbox({"lines": [{"author": "", "quote": "shown"}], "tag": "only_here"})
     with client.application.app_context():
-        picked = {pick_quote(tag="only_here", to_avoid=["political"])["lines"][0]["quote"] for _ in range(50)}
+        picked = {pick_quote(tags="only_here", to_avoid=["political"])["lines"][0]["quote"] for _ in range(50)}
     assert picked == {"shown"}
     assert client.get('/get_quote/only_here?avoid=political').json == {"lines": [{"author": "", "quote": "shown"}]}
+
+
+def test_several_tags_are_all_required(client, inbox):
+    quote_store.add_to_inbox({"lines": [{"author": "", "quote": "both"}], "tag": ["tag_and_a", "tag_and_b"]})
+    quote_store.add_to_inbox({"lines": [{"author": "", "quote": "a only"}], "tag": "tag_and_a"})
+    quote_store.add_to_inbox({"lines": [{"author": "", "quote": "b and c"}], "tag": ["tag_and_b", "tag_and_c"]})
+    both = {"lines": [{"author": "", "quote": "both"}]}
+    for _ in range(20):
+        assert client.get('/get_quote?tag=tag_and_a&tag=tag_and_b').json == both
+        assert client.get('/get_quote/tag_and_b?tag=tag_and_a').json == both
+    assert client.get('/get_quote?tag=tag_and_a&tag=unknown_tag').status_code == 404
+    assert client.get('/get_quote?tag=tag_and_a&tag=tag_and_b&avoid=tag_and_a').status_code == 404
+
+
+def test_any_avoided_tag_excludes(client, inbox):
+    for quote, tags in [("x", ["tag_or", "tag_or_x"]), ("y", ["tag_or", "tag_or_y"]), ("z", "tag_or")]:
+        quote_store.add_to_inbox({"lines": [{"author": "", "quote": quote}], "tag": tags})
+    for _ in range(20):
+        response = client.get('/get_quote/tag_or?avoid=tag_or_x&avoid=tag_or_y')
+        assert response.json == {"lines": [{"author": "", "quote": "z"}]}
+
+
+def test_no_matching_quote_is_404(client, inbox):
+    quote_store.add_to_inbox({"lines": [{"author": "", "quote": "a"}], "tag": "tag_none_a"})
+    quote_store.add_to_inbox({"lines": [{"author": "", "quote": "b"}], "tag": "tag_none_b"})
+    quote_store.add_to_inbox({"lines": [{"author": "", "quote": "ab"}], "tag": ["tag_none_a", "nsfw"]})
+    assert client.get('/get_quote?tag=tag_none_a&tag=tag_none_b').status_code == 404  # no quote has both
+    assert client.get('/get_quote/tag_none_b?avoid=tag_none_b').status_code == 404
+    assert client.get('/get_quote/tag_none_a?tag=nsfw&avoid=nsfw').status_code == 404
+    assert client.get('/get_quote/tag_none_b?tag=date').status_code == 200  # date is only a flag
+    with client.application.app_context():
+        everything = list({t for q in quote_store.load_inbox() + json.loads(
+            (Path(client.application.static_folder) / 'data/quotes.json').read_text()) for t in quote_store.quote_tags(q)})
+        assert pick_quote(to_avoid=everything) is None
+
+
+def test_date_with_other_tag(client, inbox):
+    quote_store.add_to_inbox({"lines": [{"author": "", "quote": "xmas"}], "tag": ["date", "tag_dated"], "date": "* 25/12/*"})
+    quote_store.add_to_inbox({"lines": [{"author": "", "quote": "plain"}], "tag": "tag_dated"})
+    with client.application.app_context():
+        pick = lambda day: pick_quote(date=datetime.date(2024, 12, day), tags=["date", "tag_dated"], date_freq=1)["lines"][0]["quote"]
+        assert pick(25) == "xmas"
+        assert pick(24) == "plain"  # no dated quote that day: falls back on the other tag
+        assert pick_quote(date=datetime.date(2024, 12, 24), tags="date", date_freq=1) is not None
 
 
 def test_dated_quote_hidden_from_its_other_tags(client, inbox):
     dated = {"lines": [{"author": "", "quote": "dated"}], "tag": ["date", "only_dated"], "date": "* 31/02/*"}
     quote_store.add_to_inbox(dated)
     with client.application.app_context():
-        picked = {pick_quote(tag="only_dated")["lines"][0]["quote"] for _ in range(50)}
-        assert "dated" not in picked
+        assert all(pick_quote(tags="only_dated") is None for _ in range(50))  # its only quote is dated
         avoid = ["basic", "political", "mass_effect", "lyric", "meme", "movie"]
         assert all(pick_quote(to_avoid=avoid)["lines"][0]["quote"] != "dated" for _ in range(300))
 
