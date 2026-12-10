@@ -5024,5 +5024,196 @@
 		],
 		"tag": ["date", "mass_effect"],
 		"date": "* 07/11/*"
-	}
+	},
+  {
+    "lines": [
+      {
+        "author": "James Baldwin",
+        "quote": "I imagine one of the reasons people cling to their hates so stubbornly is because they sense, once hate is gone, they will be forced to deal with pain"
+      }
+    ],
+    "tag": [
+      "political",
+      "existential"
+    ]
+  },
+  {
+    "lines": [
+      {
+        "author": "James Baldwin",
+        "quote": "Precisely at the point when you begin to develop a conscience, you must find yourself at war with your society."
+      }
+    ],
+    "tag": [
+      "political",
+      "nsfw"
+    ]
+  },
+  {
+    "lines": [
+      {
+        "author": "Sweet Pea",
+        "quote": "We can deny angels exist; convince ourselves they can’t be real. But they show up anyway, at strange places and at strange times. They can speak through any character we can imagine. They’ll shout through demons if they have to, daring us, challenging us to fight!"
+      }
+    ],
+    "tag": [
+      "movie",
+      "sucker_punch"
+    ]
+  },
+  {
+    "lines": [
+      {
+        "author": "Sweet Pea",
+        "quote": "Who honors those we love with the very life we live? Who sends monsters to kill us and at the same time sings that we’ll never die? Who teaches us what’s real and how to laugh at lies? Who decides why we live and what we’ll die to defend? Who chains us and who holds the key to set us free?\\nIt’s you. You have all the weapons you need.\\nNow fight!"
+      }
+    ],
+    "tag": [
+      "movie",
+      "motivational",
+      "sucker_punch"
+    ]
+  },
+  {
+    "lines": [
+      {
+        "author": "Dr. Vera Gorski",
+        "quote": "It’s like we talked about. You control this world. Let the pain go, let the hurt go, let the guilt go. What you are imagining right now, that world you control? That place can be as real as any pain."
+      }
+    ],
+    "tag": [
+      "movie",
+      "existential",
+      "sucker_punch"
+    ]
+  },
+  {
+    "lines": [
+      {
+        "author": "Dr. Vera Gorski",
+        "quote": "You see, your fight for survival starts right now. You don’t want to be judged? You won’t be. You don’t think you’re strong enough? You are. You’re afraid? Don’t be.\\nYou have all the weapons you need.\\nNow fight."
+      }
+    ],
+    "tag": [
+      "movie",
+      "motivational",
+      "existential",
+      "sucker_punch"
+    ]
+  },
+  {
+    "lines": [
+      {
+        "author": "The General",
+        "quote": "This is your journey, if you succeed, it will set you free."
+      }
+    ],
+    "tag": [
+      "movie",
+      "motivational",
+      "sucker_punch"
+    ]
+  },
+  {
+    "lines": [
+      {
+        "author": "The General",
+        "quote": "If you don’t stand for something, you’ll fall for anything."
+      }
+    ],
+    "tag": [
+      "political",
+      "movie",
+      "motivational",
+      "sucker_punch"
+    ]
+  },
+  {
+    "lines": [
+      {
+        "author": "The General",
+        "quote": "For those who fight for it, life has a flavour the sheltered will never know."
+      }
+    ],
+    "tag": [
+      "political",
+      "movie",
+      "motivational",
+      "existential",
+      "sucker_punch"
+    ]
+  },
+  {
+    "lines": [
+      {
+        "author": "dril",
+        "quote": "go ahead. keep screaming “Shut The Fuck Up “ at me. it only makes my opinions Worse"
+      }
+    ],
+    "tag": "meme"
+  },
+  {
+    "lines": [
+      {
+        "author": "Taric25",
+        "quote": "Since sexuality is a spectrum, there is exactly one person who is the gayest."
+      }
+    ],
+    "tag": [
+      "meme",
+      "queer"
+    ]
+  },
+  {
+    "lines": [
+      {
+        "author": "Zach Braff",
+        "quote": "Loss is a collaborative art between the people that leave us and those that remain. We dance with the shadows of their absence."
+      }
+    ],
+    "tag": [
+      "movie",
+      "existential",
+      "bojack_horseman"
+    ]
+  },
+  {
+    "lines": [
+      {
+        "author": "Herb",
+        "quote": "Ok, I don’t forgive you."
+      }
+    ],
+    "tag": [
+      "movie",
+      "bojack_horseman"
+    ]
+  },
+  {
+    "lines": [
+      {
+        "author": "Todd",
+        "quote": "You are all the things that are wrong with you! It’s not the alcohol, or the drugs, or any of the shitty things that happened in your career, or when you were a kid! It’s you! Alright? It’s you. Fuck, man. What else is there to say?"
+      }
+    ],
+    "tag": [
+      "nsfw",
+      "existential",
+      "bojack_horseman"
+    ]
+  },
+  {
+    "lines": [
+      {
+        "author": "Bojack’s mom",
+        "quote": "You were born broken, that’s your birthright. You’re Bojack Horseman. There’s no cure for that"
+      }
+    ],
+    "tag": [
+      "nsfw",
+      "movie",
+      "existential",
+      "bojack_horseman"
+    ]
+  }
 ]
